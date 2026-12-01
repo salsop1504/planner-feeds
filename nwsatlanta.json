@@ -3,8 +3,24 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-01T19:05:19Z",
+ "updated": "2026-12-01T22:09:15Z",
  "posts": [
+  {
+   "id": "2127881155244359902",
+   "time": "2026-12-01T21:42:56Z",
+   "text": "\ud83c\udf27\ufe0fAlong with warmer temperatures, a wetter weather pattern is ahead over the next couple of weeks. \n\ud83c\udf27\ufe0fAn active pattern looks to continue, likely bringing multiple rounds of rainfall as we head into the December 9-15 time frame. #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2127881155244359902",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYe8E6HXsAEcfKi.jpg",
+     "alt": "On the left of the graphic is an image showing the risk of heavy rainfall across the region from December 9-15. On the right is text describing the upcoming wet weather pattern.",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ]
+  },
   {
    "id": "2127815718280319248",
    "time": "2026-12-01T17:22:54Z",
@@ -52,22 +68,6 @@
    "url": "https://x.com/NWSAtlanta/status/2127246579187044533",
    "reply": true,
    "images": []
-  },
-  {
-   "id": "2127156325587272165",
-   "time": "2026-11-29T21:42:43Z",
-   "text": "Rain will continue through the evening. The good news is that rain has kept us just a bit cooler than forecast which will limit the severe potential this evening. A few rumbles of thunder are possible, and we still can't rule out a severe storm or two, especially in west GA #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2127156325587272165",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/tweet_video_thumb/HYUsOnwWEAA9ZkJ.jpg",
-     "alt": "",
-     "w": 600,
-     "h": 570,
-     "kind": "animated_gif"
-    }
-   ]
   }
  ]
 }
