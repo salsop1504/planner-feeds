@@ -1,0 +1,1 @@
+{ "name": "planner-feeds", "private": true, "dependencies": { "puppeteer-core": "^24.0.0" } }
