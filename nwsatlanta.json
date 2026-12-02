@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-02T04:11:46Z",
+ "updated": "2026-12-02T15:05:04Z",
  "posts": [
   {
    "id": "2127881155244359902",
@@ -38,23 +38,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2127815718280319248.png"
-  },
-  {
-   "id": "2127415001841565720",
-   "time": "2026-11-30T14:50:36Z",
-   "text": "Following seasonable and gusty conditions today, temperatures will gradually warm into the 60s to low 70s. Keep an eye on the Friday forecast as rain chances are likely to return. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2127415001841565720",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HYYYpkpXoAAwYBF.jpg",
-     "alt": "Daily highs and lows for Athens, Atlanta, Columbus, Macon and Rome through Saturday gradually increase through Saturday. Highs today will be between 55 and 61, with lows tonight between 39 and 45. By Saturday, highs for these cities will be between 67 and 73, with lows between 51 and 57. A system is expected to move through the region on Friday and bring high rain chances.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2127415001841565720.png"
   }
  ]
 }
