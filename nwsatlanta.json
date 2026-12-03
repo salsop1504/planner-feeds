@@ -3,8 +3,56 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-03T00:37:01Z",
+ "updated": "2026-12-03T14:10:17Z",
  "posts": [
+  {
+   "id": "2128490256856912021",
+   "time": "2026-12-03T14:03:17Z",
+   "text": "\"The extratropical transition of Isaias led to a broadening field of strong winds that caused damage and significant impacts in north Georgia. A 74 mph wind gust was observed in Cherokee County.\" Says MIC Keith Stellman when discussing Top 5 GA weather impacts for 2026. #ATLIWT",
+   "url": "https://x.com/NWSAtlanta/status/2128490256856912021",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYnp4ixXwAACeGh.jpg",
+     "alt": "",
+     "w": 1260,
+     "h": 946,
+     "kind": "photo"
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HYnp54GWoAAK7YV.jpg",
+     "alt": "",
+     "w": 1260,
+     "h": 946,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128490256856912021.png"
+  },
+  {
+   "id": "2128486643136930066",
+   "time": "2026-12-03T13:48:55Z",
+   "text": "Meteorologist-in-Charge Keith Stellman kicks off our Annual Integrated Warning Team (IWT) Meeting. We are excited to catch up with our partners in emergency management, media, academia and across all sectors from all over Georgia! #ATLIWT",
+   "url": "https://x.com/NWSAtlanta/status/2128486643136930066",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYnm9bJWUAAEhAZ.jpg",
+     "alt": "",
+     "w": 1260,
+     "h": 732,
+     "kind": "photo"
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HYnm_ZzX0AEU8Lc.jpg",
+     "alt": "",
+     "w": 1260,
+     "h": 669,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128486643136930066.png"
+  },
   {
    "id": "2128287161640218634",
    "time": "2026-12-03T00:36:15Z",
