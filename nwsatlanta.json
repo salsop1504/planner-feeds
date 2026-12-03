@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-03T18:40:31Z",
+ "updated": "2026-12-03T19:11:54Z",
  "posts": [
+  {
+   "id": "2128562410935984515",
+   "time": "2026-12-03T18:50:00Z",
+   "text": "Flood Inundation Mapping (FIM) is a powerful tool that allows for visualization of the water in conjunction with river flooding. Sam Marlow gives a walkthrough on how to find on. #ATLIWT",
+   "url": "https://x.com/NWSAtlanta/status/2128562410935984515",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYoqBmQXAAEjW7_.jpg",
+     "alt": "",
+     "w": 1260,
+     "h": 946,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128562410935984515.png"
+  },
   {
    "id": "2128559853996032385",
    "time": "2026-12-03T18:39:50Z",
