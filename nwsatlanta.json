@@ -3,8 +3,49 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-03T16:10:50Z",
+ "updated": "2026-12-03T16:40:45Z",
  "posts": [
+  {
+   "id": "2128529716688687175",
+   "time": "2026-12-03T16:40:05Z",
+   "text": "Probabilistic weather impact information can be conveyed on a map! These impacts are derived from critical thresholds and the chances of reaching these thresholds. Luke Culver demonstrates using an archived example from January 31, 2026. #ATLIWT",
+   "url": "https://x.com/NWSAtlanta/status/2128529716688687175",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYoNjjLXcAA354B.jpg",
+     "alt": "",
+     "w": 1260,
+     "h": 670,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128529716688687175.png"
+  },
+  {
+   "id": "2128523908970373326",
+   "time": "2026-12-03T16:17:00Z",
+   "text": "Lead Meteorologist Luke Culver demonstrates how an ensemble of models can compose a probabilistic forecast and gives an example of how to read a probabilistic forecast (i.e. the chance of a high less than 60 degrees). #ATLIWT",
+   "url": "https://x.com/NWSAtlanta/status/2128523908970373326",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYoIrjBWgAApUXm.jpg",
+     "alt": "",
+     "w": 1260,
+     "h": 934,
+     "kind": "photo"
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HYoIxbdWMAAFxzK.jpg",
+     "alt": "",
+     "w": 1260,
+     "h": 946,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128523908970373326.png"
+  },
   {
    "id": "2128521753240666494",
    "time": "2026-12-03T16:08:26Z",
