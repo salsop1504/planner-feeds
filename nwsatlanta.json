@@ -3,8 +3,49 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-03T14:10:17Z",
+ "updated": "2026-12-03T14:36:58Z",
  "posts": [
+  {
+   "id": "2128497058458025986",
+   "time": "2026-12-03T14:30:18Z",
+   "text": "\"There are multiple oscillating climate patterns that influence weather in the Southeast U.S. and across the world on a week-to-week, month-to-month, even year-to-year basis. El Ni\u00f1o/La Ni\u00f1a is one such pattern.\" WCM David Nadler and Dylan Lusk discuss in our next talk at #ATLIWT",
+   "url": "https://x.com/NWSAtlanta/status/2128497058458025986",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYnvonlWgAAMsc3.jpg",
+     "alt": "",
+     "w": 1260,
+     "h": 946,
+     "kind": "photo"
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HYnvrrdXwAE2HRr.jpg",
+     "alt": "",
+     "w": 1260,
+     "h": 884,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128497058458025986.png"
+  },
+  {
+   "id": "2128492819463671976",
+   "time": "2026-12-03T14:13:28Z",
+   "text": "MIC Keith Stellman displays a map of the rainfall totals associated with the McCaysville Flood overlaid with terrain, rivers, and drainage basins while discussing the top 5 impactful GA weather events for 2026. #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2128492819463671976",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYnsZcIXAAARBBJ.jpg",
+     "alt": "",
+     "w": 1260,
+     "h": 946,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128492819463671976.png"
+  },
   {
    "id": "2128490256856912021",
    "time": "2026-12-03T14:03:17Z",
