@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-03T17:40:46Z",
+ "updated": "2026-12-03T18:40:31Z",
  "posts": [
+  {
+   "id": "2128559853996032385",
+   "time": "2026-12-03T18:39:50Z",
+   "text": "Meteorologist Sam Marlow breaks down the categories of impact-based Flash Flood Warnings. Only \"considerable\" and \"catastrophic\" Flash Flood Warnings activate WEA alerts. \nA \"catastrophic\" tag upgrades the warning to a Flash Flood Emergency. #ATLIWT",
+   "url": "https://x.com/NWSAtlanta/status/2128559853996032385",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYopP2LWAAASgRW.jpg",
+     "alt": "",
+     "w": 1260,
+     "h": 946,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128559853996032385.png"
+  },
   {
    "id": "2128529716688687175",
    "time": "2026-12-03T16:40:05Z",
