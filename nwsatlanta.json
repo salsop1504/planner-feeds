@@ -3,8 +3,42 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-04T22:42:50Z",
+ "updated": "2026-12-04T23:06:38Z",
  "posts": [
+  {
+   "id": "2128987607430271079",
+   "time": "2026-12-04T22:59:34Z",
+   "text": "Tornado Warning including Chattahoochee County, GA, Muscogee County, GA until 6:30 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2128987607430271079",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYuu8cKXwAAnvjA.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 6:30 PM EST. The warning includes Chattahoochee County, GA, Muscogee County, GA.  This warning is for Central Chattahoochee County in west central Georgia and Southeastern Muscogee County in west central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 18,843 people in the warning along with 3 schools and 0 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128987607430271079.png"
+  },
+  {
+   "id": "2128984538311246134",
+   "time": "2026-12-04T22:47:23Z",
+   "text": "Tornado Warning continues for Chattahoochee County, GA, Muscogee County, GA until 6:00 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2128984538311246134",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYusJylWUAAi-ps.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 6:00 PM EST. The warning includes Chattahoochee County, GA, Muscogee County, GA.  This warning is for West Central Chattahoochee and South Central Muscogee Counties. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 62,205 people in the warning along with 25 schools and 1 hospital.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128984538311246134.png"
+  },
   {
    "id": "2128980174678925727",
    "time": "2026-12-04T22:30:02Z",
