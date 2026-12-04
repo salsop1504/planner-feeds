@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-04T15:09:38Z",
+ "updated": "2026-12-04T17:38:09Z",
  "posts": [
+  {
+   "id": "2128903388871963078",
+   "time": "2026-12-04T17:24:55Z",
+   "text": "Flash Flood Warning including Atlanta GA, Sandy Springs GA and  Johns Creek GA until 6:30 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2128903388871963078",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYtiWQ-XQAAvopq.jpg",
+     "alt": "This graphic displays a flash flood warning plotted on a map. The warning is in effect until 6:30 PM EST. The warning includes Atlanta GA, Sandy Springs GA and Johns Creek GA.  This warning is for Northwestern Clayton County in north central Georgia, Southern Cobb County in north central Georgia, DeKalb County in north central Georgia, Douglas County in north central Georgia, Fulton County in north central Georgia and Southwestern Gwinnett County in north central Georgia. Avoid walking or driving through flood waters! Move immediately to higher ground! There are 2,527,891 people in the warning along with 458 schools and 32 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128903388871963078.png"
+  },
   {
    "id": "2128866874926436716",
    "time": "2026-12-04T14:59:50Z",
