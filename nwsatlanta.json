@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-04T00:13:17Z",
+ "updated": "2026-12-04T15:09:38Z",
  "posts": [
+  {
+   "id": "2128866874926436716",
+   "time": "2026-12-04T14:59:50Z",
+   "text": "There is a Marginal Risk (level 1 of 5) for severe weather in portions of north and west Georgia this afternoon and evening. A few strong to severe storms will be capable of producing damaging wind gusts, frequent lightning, and heavy rain. A brief tornado cannot be ruled out.",
+   "url": "https://x.com/NWSAtlanta/status/2128866874926436716",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYs-g9fXgAAuhAJ.jpg",
+     "alt": "",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128866874926436716.png"
+  },
   {
    "id": "2128640659875905867",
    "time": "2026-12-04T00:00:56Z",
