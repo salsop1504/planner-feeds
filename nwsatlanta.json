@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-04T17:38:09Z",
+ "updated": "2026-12-04T18:41:48Z",
  "posts": [
+  {
+   "id": "2128917687166280081",
+   "time": "2026-12-04T18:21:44Z",
+   "text": "Flash Flood Warning including Atlanta GA, Hartsfield-Jackson Atlanta Airport GA and  North Atlanta GA until 7:15 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2128917687166280081",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYtvWhaW0AAT7_c.jpg",
+     "alt": "This graphic displays a flash flood warning plotted on a map. The warning is in effect until 7:15 PM EST. The warning includes Atlanta GA, Hartsfield-Jackson Atlanta Airport GA and North Atlanta GA.  This warning is for Northwestern Clayton County in north central Georgia, Northwestern DeKalb County in north central Georgia, South Central Fulton County in north central Georgia and West Central Gwinnett County in north central Georgia. Avoid walking or driving through flood waters! Move immediately to higher ground! There are 1,206,404 people in the warning along with 236 schools and 20 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128917687166280081.png"
+  },
   {
    "id": "2128903388871963078",
    "time": "2026-12-04T17:24:55Z",
