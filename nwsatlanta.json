@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-04T18:41:48Z",
+ "updated": "2026-12-04T22:42:50Z",
  "posts": [
+  {
+   "id": "2128980174678925727",
+   "time": "2026-12-04T22:30:02Z",
+   "text": "Tornado Warning including Columbus GA until 6:00 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2128980174678925727",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYuoLxRXUAAsqQP.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 6:00 PM EST. The warning includes Columbus GA.  This warning is for West Central Chattahoochee County in west central Georgia and Southwestern Muscogee County in west central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 114,738 people in the warning along with 43 schools and 2 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128980174678925727.png"
+  },
   {
    "id": "2128917687166280081",
    "time": "2026-12-04T18:21:44Z",
