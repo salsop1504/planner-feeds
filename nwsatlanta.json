@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-05T18:08:59Z",
+ "updated": "2026-12-05T19:08:27Z",
  "posts": [
   {
    "id": "2129276013041405991",
@@ -279,40 +279,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128611297449083095.png"
-  },
-  {
-   "id": "2128562410935984515",
-   "time": "2026-12-03T18:50:00Z",
-   "text": "Flood Inundation Mapping (FIM) is a powerful tool that allows for visualization of the water in conjunction with river flooding. Sam Marlow gives a walkthrough on how to find on. #ATLIWT",
-   "url": "https://x.com/NWSAtlanta/status/2128562410935984515",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HYoqBmQXAAEjW7_.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 946,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128562410935984515.png"
-  },
-  {
-   "id": "2128559853996032385",
-   "time": "2026-12-03T18:39:50Z",
-   "text": "Meteorologist Sam Marlow breaks down the categories of impact-based Flash Flood Warnings. Only \"considerable\" and \"catastrophic\" Flash Flood Warnings activate WEA alerts. \nA \"catastrophic\" tag upgrades the warning to a Flash Flood Emergency. #ATLIWT",
-   "url": "https://x.com/NWSAtlanta/status/2128559853996032385",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HYopP2LWAAASgRW.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 946,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128559853996032385.png"
   }
  ]
 }
