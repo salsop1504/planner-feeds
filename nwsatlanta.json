@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-05T00:41:10Z",
+ "updated": "2026-12-05T04:05:30Z",
  "posts": [
+  {
+   "id": "2129063012807868845",
+   "time": "2026-12-05T03:59:12Z",
+   "text": "Dense fog is ongoing in some areas and expected to develop in others through the overnight hours and remain until 10 am Saturday morning. Please use caution if driving and use low beams in fog. #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2129063012807868845",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYvzhw6WwAAI7CG.jpg",
+     "alt": "National Weather Service Atlanta graphic warning of dense fog until 10 AM Saturday, December 5, 2026. Visibility is at or below 1/4 mile generally along I-85 and through metro Atlanta, Athens, and Columbus. Drivers should slow down, increase following distance, and use low-beam headlights. Latest info at weather.gov/atlanta.",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129063012807868845.png"
+  },
   {
    "id": "2128987607430271079",
    "time": "2026-12-04T22:59:34Z",
