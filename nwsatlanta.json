@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-05T22:06:57Z",
+ "updated": "2026-12-05T22:43:05Z",
  "posts": [
   {
    "id": "2129276013041405991",
@@ -224,37 +224,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128640659875905867.png"
-  },
-  {
-   "id": "2128615539949846685",
-   "time": "2026-12-03T22:21:07Z",
-   "text": "During the flood event exercise at #ATLIWT, the attendees were split into 4 groups: emergency management, media, school officials, and healthcare/transportation/state agencies. Each group provided valuable discussion about their operations and needs through a high-impact event.",
-   "url": "https://x.com/NWSAtlanta/status/2128615539949846685",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HYpat8VWUAADYGq.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 656,
-     "kind": "photo"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/HYpbtzxXUAAeqtZ.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 703,
-     "kind": "photo"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/HYpcgyDWoAE9Q8l.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 456,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128615539949846685.png"
   }
  ]
 }
