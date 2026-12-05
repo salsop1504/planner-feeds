@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-05T15:41:44Z",
+ "updated": "2026-12-05T16:10:01Z",
  "posts": [
   {
    "id": "2129168224306491410",
@@ -311,47 +311,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128523908970373326.png"
-  },
-  {
-   "id": "2128521753240666494",
-   "time": "2026-12-03T16:08:26Z",
-   "text": "\"There is more that can be taken from a forecast than a deterministic value. The forecast can also convey a range of potential outcomes, the chance an event will or will not occur, and the chance a threshold value may be met.\" Lead Meteorologist Luke Culver explains. #ATLIWT",
-   "url": "https://x.com/NWSAtlanta/status/2128521753240666494",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HYoGmejWYAA3N2G.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 946,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128521753240666494.png"
-  },
-  {
-   "id": "2128518174832574842",
-   "time": "2026-12-03T15:54:13Z",
-   "text": "Tools such as the GTRI/GT/UGA X-Band Weather Radar (GAWX) and the North Georgia Lightning Mapping Array are highly valuable to us when diagnosing storms and severe weather, helping us get a more comprehensive view. #ATLIWT",
-   "url": "https://x.com/NWSAtlanta/status/2128518174832574842",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HYoC597XYAAjfLy.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 946,
-     "kind": "photo"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/HYoC96bWsAAy7vt.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 946,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128518174832574842.png"
   }
  ]
 }
