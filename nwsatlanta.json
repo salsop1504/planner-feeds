@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-05T19:08:27Z",
+ "updated": "2026-12-05T22:06:57Z",
  "posts": [
   {
    "id": "2129276013041405991",
@@ -255,30 +255,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128615539949846685.png"
-  },
-  {
-   "id": "2128611297449083095",
-   "time": "2026-12-03T22:04:15Z",
-   "text": "The last session of the #ATLIWT was an interactive simulation of the lead-up, watch/warning phase, and aftermath of a flood event. This session was organized and narrated by Lead Meteorologists Katie Martin-Ehmann and Luke Culver.",
-   "url": "https://x.com/NWSAtlanta/status/2128611297449083095",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HYpWi72XoAAIoVL.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 946,
-     "kind": "photo"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/HYpXjLRXIAAOTpE.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 946,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128611297449083095.png"
   }
  ]
 }
