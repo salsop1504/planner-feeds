@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-04T23:06:38Z",
+ "updated": "2026-12-05T00:41:10Z",
  "posts": [
   {
    "id": "2128987607430271079",
@@ -476,23 +476,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128486643136930066.png"
-  },
-  {
-   "id": "2128287161640218634",
-   "time": "2026-12-03T00:36:15Z",
-   "text": "An active weather patterns returns beginning Friday. Widespread rain, some of which could be locally heavy, can be expected on Friday. A stronger storm system could bring the risk for more widespread heavy rainfall and a potential severe threat for Sunday.  #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2128287161640218634",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HYkwt0cWMAA2No7.jpg",
-     "alt": "On the left is a table of local Georgia cities. On the right is a table with the probability of rainfall for that hour. ",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128287161640218634.png"
   }
  ]
 }
