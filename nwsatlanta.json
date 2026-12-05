@@ -3,8 +3,42 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-05T04:05:30Z",
+ "updated": "2026-12-05T11:07:06Z",
  "posts": [
+  {
+   "id": "2129168224306491410",
+   "time": "2026-12-05T10:57:17Z",
+   "text": "Tornado Warning continues for Smyrna GA, Mableton GA and  Powder Springs GA until 6:15 AM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129168224306491410",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYxTNtBW8AAHqE5.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 6:15 AM EST. The warning includes Smyrna GA, Mableton GA and Powder Springs GA.  This warning is for Southern Cobb County. The threats associated with this warning are a observed tornado and no hail is expected. There are 271,105 people in the warning along with 42 schools and 4 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129168224306491410.png"
+  },
+  {
+   "id": "2129165445294948642",
+   "time": "2026-12-05T10:46:14Z",
+   "text": "Tornado Warning including Smyrna GA, Mableton GA and  Powder Springs GA until 6:15 AM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129165445294948642",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYxQr-HW8AA4D2j.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 6:15 AM EST. The warning includes Smyrna GA, Mableton GA and Powder Springs GA.  This warning is for Southern Cobb County in north central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 271,105 people in the warning along with 42 schools and 4 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129165445294948642.png"
+  },
   {
    "id": "2129063012807868845",
    "time": "2026-12-05T03:59:12Z",
