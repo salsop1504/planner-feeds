@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-05T14:39:03Z",
+ "updated": "2026-12-05T15:05:22Z",
  "posts": [
   {
    "id": "2129168224306491410",
@@ -414,30 +414,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128507167238168819.png"
-  },
-  {
-   "id": "2128500912729768103",
-   "time": "2026-12-03T14:45:37Z",
-   "text": "Lead Meteorologist Dylan Lusk highlights that a strong El Ni\u00f1o often corresponds with heavier rainfall and a greater potential for flooding due to a stronger Pacific/Subtropical jet stream. #ATLIWT",
-   "url": "https://x.com/NWSAtlanta/status/2128500912729768103",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HYnzy2jWsAAuD8h.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 946,
-     "kind": "photo"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/HYnz5B1WEAAnmxm.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 946,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128500912729768103.png"
   }
  ]
 }
