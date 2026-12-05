@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-05T15:05:22Z",
+ "updated": "2026-12-05T15:41:44Z",
  "posts": [
   {
    "id": "2129168224306491410",
@@ -352,68 +352,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128518174832574842.png"
-  },
-  {
-   "id": "2128514014112272608",
-   "time": "2026-12-03T15:37:41Z",
-   "text": "Next up at the #ATLIWT is Dr. Michael Peterson, discussing the latest updates from the Georgia Tech Research Institute's (GTRI) Severe Storms Research Center.",
-   "url": "https://x.com/NWSAtlanta/status/2128514014112272608",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HYn_-2JXYAAHqLP.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 946,
-     "kind": "photo"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/HYoALiGWwAAMvHv.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 946,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128514014112272608.png"
-  },
-  {
-   "id": "2128507167238168819",
-   "time": "2026-12-03T15:10:29Z",
-   "text": "Snowfall has been variable over past strong El Ni\u00f1o winters. Other global climate patterns such as the North Atlantic Oscillation (NAO), Pacific Decadal Oscillation (PDO) and Arctic Oscillation (AO) can phase with El Ni\u00f1o in a way that creates favorable or unfavorable conditions.",
-   "url": "https://x.com/NWSAtlanta/status/2128507167238168819",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HYn4IJeWYAEsMSn.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 946,
-     "kind": "photo"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/HYn4ObVWQAAu14P.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 946,
-     "kind": "photo"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/HYn4SDrXkAAqPJ_.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 946,
-     "kind": "photo"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/HYn4VlwWkAA6qH7.jpg",
-     "alt": "",
-     "w": 1260,
-     "h": 946,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128507167238168819.png"
   }
  ]
 }
