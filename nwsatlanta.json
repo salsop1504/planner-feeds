@@ -3,8 +3,51 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-05T16:41:53Z",
+ "updated": "2026-12-05T18:08:59Z",
  "posts": [
+  {
+   "id": "2129276013041405991",
+   "time": "2026-12-05T18:05:36Z",
+   "text": "The line of storms will bring damaging wind gusts and the potential for tornadoes. These threats will be greatest in the orange- and yellow-shaded areas. Be sure to have a way to receive warnings overnight! #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2129276013041405991",
+   "reply": false,
+   "images": [],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129276013041405991.png"
+  },
+  {
+   "id": "2129276010281537600",
+   "time": "2026-12-05T18:05:35Z",
+   "text": "[Sun. into Mon.] Severe weather? \ud83c\udf29\ud83d\udca8\n\nIsolated severe storms may occur as early as Sun. afternoon, but the main window for severe weather will be Sun. evening into early Mon. morning. A line of storms will move across the area from northwest to southeast. #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2129276010281537600",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYy0m7LXUAAxw9U.jpg",
+     "alt": "National Weather Service Atlanta graphic showing a Severe Thunderstorm Risk for Sunday, December 6, 2026, from 6 PM Sunday to 6 AM Monday. The highest local threat level is 3 out of 5 (Enhanced Risk) across northwest and west-central Georgia\u2014including Dalton, Rome, Jasper, Carrollton, and Atlanta\u2014surrounded by a Level 2 (Slight Risk) including Blairsville, Gainesville, Athens, LaGrange, Griffin, and Columbus, and a Level 1 (Marginal Risk) including Macon, Sandersville, and Americus. A line of thunderstorms will move northwest to southeast Sunday evening into early Monday morning. Detailed threats: damaging winds gusts up to 60 mph; a few tornadoes; and dime-sized hail possible. More information at weather.gov/Atlanta. Updated Saturday, December 5, 2026.",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129276010281537600.png"
+  },
+  {
+   "id": "2129272103971266797",
+   "time": "2026-12-05T17:50:04Z",
+   "text": "[Sun. into Mon.] Flash flooding? \ud83c\udf27\n\nStorms with persistent heavy rain may cause isolated flash flooding across parts of north GA. Flooding is most likely in poor drainage and urban areas. A southward expansion of the Watch is possible in the next 24 hours, so stay tuned. #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2129272103971266797",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HYyw7tWXMAAof96.jpg",
+     "alt": "National Weather Service Atlanta Flood Watch graphic valid from 10 AM Sunday until 4 AM Monday for portions of north Georgia. Widespread rainfall of 1 to 2 inches is forecast, with localized amounts of 3 to 4 inches possible. Do not attempt to drive through water-covered roadways, and exercise caution near rivers, creeks, and streams. Turn around, don\u2019t drown. Latest info at weather.gov/atlanta. Updated December 5, 2026.",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129272103971266797.png"
+  },
   {
    "id": "2129168224306491410",
    "time": "2026-12-05T10:57:17Z",
