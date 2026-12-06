@@ -3,8 +3,42 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-06T22:36:21Z",
+ "updated": "2026-12-06T23:08:38Z",
  "posts": [
+  {
+   "id": "2129711684356903392",
+   "time": "2026-12-06T22:56:48Z",
+   "text": "Tornado Warning including Zebulon GA, Woodbury GA and  Milner GA until 6:30 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129711684356903392",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5BfQOXoAAmFrq.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 6:30 PM EST. The warning includes Zebulon GA, Woodbury GA and Milner GA.  This warning is for Northwestern Lamar County in west central Georgia, Southeastern Meriwether County in west central Georgia, Pike County in west central Georgia, South Central Spalding County in west central Georgia and Northwestern Upson County in west central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 34,477 people in the warning along with 10 schools and 0 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129711684356903392.png"
+  },
+  {
+   "id": "2129707866168692987",
+   "time": "2026-12-06T22:41:38Z",
+   "text": "A tornado watch has been issued for parts of Georgia, North Carolina and South Carolina until 1 AM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129707866168692987",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY4-A_yWIAAf2aI.jpg",
+     "alt": "This graphic displays Tornado Watch watch number 721 plotted on a map. The watch is in effect until 1:00 AM EST. The watch includes parts of Georgia, North Carolina and South Carolina. The threats associated with this watch are a couple strong tornadoes possible, isolated hail up to quarter size possible and scattered gusts up to 70 mph likely. There are 13,840,066 people in the watch along with 3122 schools and 229 hospitals.",
+     "w": 1030,
+     "h": 780,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129707866168692987.png"
+  },
   {
    "id": "2129706256793243954",
    "time": "2026-12-06T22:35:14Z",
@@ -395,40 +429,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129664466178408640.png"
-  },
-  {
-   "id": "2129662677035127115",
-   "time": "2026-12-06T19:42:04Z",
-   "text": "Severe Thunderstorm Warning including Varnell GA, Eton GA and  Cohutta GA until 3:15 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129662677035127115",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4U6p8XIAAQ3ov.jpg",
-     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 3:15 PM EST. The warning includes Varnell GA, Eton GA and Cohutta GA.  This warning is for Northwestern Fannin County in north central Georgia, Northern Murray County in northwestern Georgia and Northeastern Whitfield County in northwestern Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 41,205 people in the warning along with 15 schools and 1 hospital.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129662677035127115.png"
-  },
-  {
-   "id": "2129661759057215555",
-   "time": "2026-12-06T19:38:25Z",
-   "text": "Severe Thunderstorm Warning continues for Dalton GA, LaFayette GA and  Summerville GA until 2:45 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129661759057215555",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4UFOPWoAAOwtJ.jpg",
-     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 2:45 PM EST. The warning includes Dalton GA, LaFayette GA and Summerville GA. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 164,555 people in the warning along with 56 schools and 2 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129661759057215555.png"
   }
  ]
 }
