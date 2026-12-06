@@ -3,8 +3,76 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-06T20:04:42Z",
+ "updated": "2026-12-06T20:38:21Z",
  "posts": [
+  {
+   "id": "2129673986988548604",
+   "time": "2026-12-06T20:27:00Z",
+   "text": "Tornado Warning including Calhoun GA, Summerville GA and  Resaca GA until 4:15 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129673986988548604",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY4fM_FXkAEmS5e.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 4:15 PM EST. The warning includes Calhoun GA, Summerville GA and Resaca GA.  This warning is for Central Chattooga County in northwestern Georgia, Northeastern Floyd County in northwestern Georgia, Northwestern Gordon County in northwestern Georgia, Southwestern Murray County in northwestern Georgia and South Central Whitfield County in northwestern Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 38,411 people in the warning along with 15 schools and 2 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129673986988548604.png"
+  },
+  {
+   "id": "2129672996398743605",
+   "time": "2026-12-06T20:23:04Z",
+   "text": "Severe Thunderstorm Warning including Calhoun GA, Summerville GA and  Trion GA until 4:00 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129672996398743605",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY4eTUHW0AA-5lj.jpg",
+     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 4:00 PM EST. The warning includes Calhoun GA, Summerville GA and Trion GA.  This warning is for Chattooga County in northwestern Georgia, Northern Floyd County in northwestern Georgia, Western Gordon County in northwestern Georgia, Southeastern Walker County in northwestern Georgia and South Central Whitfield County in northwestern Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 64,802 people in the warning along with 23 schools and 2 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129672996398743605.png"
+  },
+  {
+   "id": "2129670927801528341",
+   "time": "2026-12-06T20:14:51Z",
+   "text": "Tornado Warning including Chatsworth GA, Blue Ridge GA and  Cherry Log GA until 4:00 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129670927801528341",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY4ca7OXEAAyTZ6.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 4:00 PM EST. The warning includes Chatsworth GA, Blue Ridge GA and Cherry Log GA.  This warning is for Northwestern Fannin County in north central Georgia, Northern Gilmer County in north central Georgia, Southern Murray County in northwestern Georgia and Southeastern Whitfield County in northwestern Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 38,248 people in the warning along with 9 schools and 1 hospital.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129670927801528341.png"
+  },
+  {
+   "id": "2129668497646944764",
+   "time": "2026-12-06T20:05:11Z",
+   "text": "Severe Thunderstorm Warning including Dalton GA, Chatsworth GA and  Eton GA until 3:45 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129668497646944764",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY4aNc6WAAAfAOy.jpg",
+     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 3:45 PM EST. The warning includes Dalton GA, Chatsworth GA and Eton GA.  This warning is for Northwestern Fannin County in north central Georgia, Northwestern Gilmer County in north central Georgia, Northwestern Gordon County in northwestern Georgia, Murray County in northwestern Georgia, Southeastern Walker County in northwestern Georgia and Southern Whitfield County in northwestern Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 115,694 people in the warning along with 36 schools and 1 hospital.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129668497646944764.png"
+  },
   {
    "id": "2129664466178408640",
    "time": "2026-12-06T19:49:10Z",
