@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-06T00:11:49Z",
+ "updated": "2026-12-06T03:06:54Z",
  "posts": [
+  {
+   "id": "2129406002818601146",
+   "time": "2026-12-06T02:42:08Z",
+   "text": "With severe weather expected tomorrow, check out this safety checklist to make sure you are prepared before it happens! #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2129406002818601146",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY0ravIWkAA-cCt.jpg",
+     "alt": "An infographic titled \"Safety Checklist\" on a black background featuring five rounded, colored rectangular boxes with icons and severe weather preparedness tips, credited to @NWSAtlanta with the National Weather Service logo in the bottom right corner.\n\nTop-left (red box with a radio icon): \"Have multiple ways to receive weather alerts: WEA, NOAA weather radio, cell phone apps, etc.\"\n\nTop-right (light blue box with a map pin icon): \"Know where you are on a map: Your home, school, and/or work location.\"\n\nMiddle-left (teal box with a clipboard and pencil icon): \"Have a safety plan: Everyone knows where to go & what to do.\"\n\nMiddle-right (orange box with a first-aid kit icon): \"Have an Emergency Kit: In your safe place or readily available.\"\n\nBottom-center (light purple box with a tornado shelter sign icon): \"Know where your safe place is: Home, community shelter, friend\u2019s house, etc.\"",
+     "w": 960,
+     "h": 540,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129406002818601146.png"
+  },
   {
    "id": "2129276013041405991",
    "time": "2026-12-05T18:05:36Z",
