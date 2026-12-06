@@ -3,8 +3,42 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-06T18:36:14Z",
+ "updated": "2026-12-06T19:08:51Z",
  "posts": [
+  {
+   "id": "2129652298359984419",
+   "time": "2026-12-06T19:00:49Z",
+   "text": "Severe Thunderstorm Warning including Dalton GA, Fort Oglethorpe GA and  LaFayette GA until 2:45 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129652298359984419",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY4LeggXQAAWhKP.jpg",
+     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 2:45 PM EST. The warning includes Dalton GA, Fort Oglethorpe GA and LaFayette GA.  This warning is for Catoosa County in northwestern Georgia, Northern Chattooga County in northwestern Georgia, Northwestern Gordon County in northwestern Georgia, Walker County in northwestern Georgia and Whitfield County in northwestern Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 251,035 people in the warning along with 85 schools and 3 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129652298359984419.png"
+  },
+  {
+   "id": "2129648337741656427",
+   "time": "2026-12-06T18:45:05Z",
+   "text": "Tornado Warning including Fort Oglethorpe GA, Fairview GA and  Lakeview GA until 2:00 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129648337741656427",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY4H3_0XMAAxKvy.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 2:00 PM EST. The warning includes Fort Oglethorpe GA, Fairview GA and Lakeview GA.  This warning is for Northwestern Catoosa County in northwestern Georgia, Central Dade County in northwestern Georgia and Northwestern Walker County in northwestern Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 65,848 people in the warning along with 19 schools and 1 hospital.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129648337741656427.png"
+  },
   {
    "id": "2129642806926856262",
    "time": "2026-12-06T18:23:06Z",
