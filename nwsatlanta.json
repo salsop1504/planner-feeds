@@ -3,8 +3,59 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-06T23:08:38Z",
+ "updated": "2026-12-06T23:41:02Z",
  "posts": [
+  {
+   "id": "2129719886062489866",
+   "time": "2026-12-06T23:29:23Z",
+   "text": "Tornado Warning continues for LaGrange GA and  Gabbettville GA until 6:45 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129719886062489866",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5I8q1WAAABnYn.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 6:45 PM EST. The warning includes LaGrange GA and Gabbettville GA.  This warning is for Northwestern Harris County. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 60,191 people in the warning along with 17 schools and 1 hospital.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129719886062489866.png"
+  },
+  {
+   "id": "2129716142591602695",
+   "time": "2026-12-06T23:14:31Z",
+   "text": "Tornado Warning including LaGrange GA and  Gabbettville GA until 6:45 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129716142591602695",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5FixWX0AAcZNz.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 6:45 PM EST. The warning includes LaGrange GA and Gabbettville GA.  This warning is for Northwestern Harris County in west central Georgia and Southern Troup County in west central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 61,041 people in the warning along with 17 schools and 2 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129716142591602695.png"
+  },
+  {
+   "id": "2129715134339612957",
+   "time": "2026-12-06T23:10:30Z",
+   "text": "Tornado Warning continues for Zebulon GA, Milner GA and  Concord GA until 6:30 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129715134339612957",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5EoD6XUAAKIgn.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 6:30 PM EST. The warning includes Zebulon GA, Milner GA and Concord GA.  This warning is for Southeastern Meriwether and Northwestern Upson Counties. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 30,749 people in the warning along with 9 schools and 0 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129715134339612957.png"
+  },
   {
    "id": "2129711684356903392",
    "time": "2026-12-06T22:56:48Z",
@@ -378,57 +429,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129672996398743605.png"
-  },
-  {
-   "id": "2129670927801528341",
-   "time": "2026-12-06T20:14:51Z",
-   "text": "Tornado Warning including Chatsworth GA, Blue Ridge GA and  Cherry Log GA until 4:00 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129670927801528341",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4ca7OXEAAyTZ6.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 4:00 PM EST. The warning includes Chatsworth GA, Blue Ridge GA and Cherry Log GA.  This warning is for Northwestern Fannin County in north central Georgia, Northern Gilmer County in north central Georgia, Southern Murray County in northwestern Georgia and Southeastern Whitfield County in northwestern Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 38,248 people in the warning along with 9 schools and 1 hospital.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129670927801528341.png"
-  },
-  {
-   "id": "2129668497646944764",
-   "time": "2026-12-06T20:05:11Z",
-   "text": "Severe Thunderstorm Warning including Dalton GA, Chatsworth GA and  Eton GA until 3:45 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129668497646944764",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4aNc6WAAAfAOy.jpg",
-     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 3:45 PM EST. The warning includes Dalton GA, Chatsworth GA and Eton GA.  This warning is for Northwestern Fannin County in north central Georgia, Northwestern Gilmer County in north central Georgia, Northwestern Gordon County in northwestern Georgia, Murray County in northwestern Georgia, Southeastern Walker County in northwestern Georgia and Southern Whitfield County in northwestern Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 115,694 people in the warning along with 36 schools and 1 hospital.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129668497646944764.png"
-  },
-  {
-   "id": "2129664466178408640",
-   "time": "2026-12-06T19:49:10Z",
-   "text": "Severe Thunderstorm Warning including LaFayette GA, Summerville GA and  Trion GA until 3:15 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129664466178408640",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4Wi0CWIAAyqGC.jpg",
-     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 3:15 PM EST. The warning includes LaFayette GA, Summerville GA and Trion GA.  This warning is for Northern Chattooga County in northwestern Georgia and Southern Walker County in northwestern Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 33,177 people in the warning along with 16 schools and 1 hospital.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129664466178408640.png"
   }
  ]
 }
