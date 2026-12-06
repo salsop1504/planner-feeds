@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-05T22:43:05Z",
+ "updated": "2026-12-06T00:11:49Z",
  "posts": [
   {
    "id": "2129276013041405991",
@@ -200,30 +200,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128866874926436716.png"
-  },
-  {
-   "id": "2128640659875905867",
-   "time": "2026-12-04T00:00:56Z",
-   "text": "An active weather pattern is ahead!\n\u27a1\ufe0fFri - Fri night brings 1st round of showers &amp; storms.\n\u27a1\ufe0fSevere risk is low, but strongest storms could bring a risk for strong wind gusts &amp; locally heavy rainfall.\n\u26c8\ufe0fA stronger system on Sun. may bring a higher severe &amp; heavy rain risk. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2128640659875905867",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HYpyT-8WsAE087S.jpg",
-     "alt": "A table shows rain chances for a number of cities across Georgia over the next several days.",
-     "w": 1642,
-     "h": 1574,
-     "kind": "photo"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/HYpyUujXQAAi1xB.jpg",
-     "alt": "On the left side of the graphic is text describing a Marginal Severe risk for parts of northwest Georgia on Friday. On the right is a map showing the extent of the risk area.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128640659875905867.png"
   }
  ]
 }
