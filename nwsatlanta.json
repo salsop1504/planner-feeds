@@ -3,8 +3,76 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-06T20:38:21Z",
+ "updated": "2026-12-06T21:08:59Z",
  "posts": [
+  {
+   "id": "2129682702957724015",
+   "time": "2026-12-06T21:01:38Z",
+   "text": "Severe Thunderstorm Warning including Blue Ridge GA, McCaysville GA and  Epworth GA until 4:15 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129682702957724015",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY4nIUQXQAAVl9R.jpg",
+     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 4:15 PM EST. The warning includes Blue Ridge GA, McCaysville GA and Epworth GA.  This warning is for Northeastern Fannin County in north central Georgia and Northwestern Union County in north central Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 18,109 people in the warning along with 5 schools and 1 hospital.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129682702957724015.png"
+  },
+  {
+   "id": "2129682118653427863",
+   "time": "2026-12-06T20:59:19Z",
+   "text": "Severe Thunderstorm Warning including Dalton GA, LaFayette GA and  Chatsworth GA until 4:45 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129682118653427863",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY4mmUnXsAAz4PW.jpg",
+     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 4:45 PM EST. The warning includes Dalton GA, LaFayette GA and Chatsworth GA.  This warning is for Central Catoosa County in northwestern Georgia, Northern Chattooga County in northwestern Georgia, Southwestern Dade County in northwestern Georgia, Northwestern Murray County in northwestern Georgia, Walker County in northwestern Georgia and Whitfield County in northwestern Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 188,763 people in the warning along with 61 schools and 3 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129682118653427863.png"
+  },
+  {
+   "id": "2129678673112387687",
+   "time": "2026-12-06T20:45:37Z",
+   "text": "Flash Flood Warning including Dalton GA, Fort Oglethorpe GA and  LaFayette GA until 9:45 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129678673112387687",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY4jdwPXQAASipg.jpg",
+     "alt": "This graphic displays a flash flood warning plotted on a map. The warning is in effect until 9:45 PM EST. The warning includes Dalton GA, Fort Oglethorpe GA and LaFayette GA.  This warning is for Catoosa County in northwestern Georgia, Chattooga County in northwestern Georgia, Dade County in northwestern Georgia, Murray County in northwestern Georgia, Walker County in northwestern Georgia and Whitfield County in northwestern Georgia. Avoid walking or driving through flood waters! Move immediately to higher ground! There are 302,461 people in the warning along with 102 schools and 5 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129678673112387687.png"
+  },
+  {
+   "id": "2129678280349385002",
+   "time": "2026-12-06T20:44:04Z",
+   "text": "Tornado Warning continues for Blue Ridge GA and  Cherry Log GA until 4:00 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129678280349385002",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY4jG5uWcAAvhee.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 4:00 PM EST. The warning includes Blue Ridge GA and Cherry Log GA.  This warning is for Southern Murray and Southeastern Whitfield Counties. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 16,745 people in the warning along with 4 schools and 1 hospital.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129678280349385002.png"
+  },
   {
    "id": "2129673986988548604",
    "time": "2026-12-06T20:27:00Z",
@@ -345,40 +413,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128987607430271079.png"
-  },
-  {
-   "id": "2128984538311246134",
-   "time": "2026-12-04T22:47:23Z",
-   "text": "Tornado Warning continues for Chattahoochee County, GA, Muscogee County, GA until 6:00 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2128984538311246134",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HYusJylWUAAi-ps.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 6:00 PM EST. The warning includes Chattahoochee County, GA, Muscogee County, GA.  This warning is for West Central Chattahoochee and South Central Muscogee Counties. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 62,205 people in the warning along with 25 schools and 1 hospital.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128984538311246134.png"
-  },
-  {
-   "id": "2128980174678925727",
-   "time": "2026-12-04T22:30:02Z",
-   "text": "Tornado Warning including Columbus GA until 6:00 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2128980174678925727",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HYuoLxRXUAAsqQP.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 6:00 PM EST. The warning includes Columbus GA.  This warning is for West Central Chattahoochee County in west central Georgia and Southwestern Muscogee County in west central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 114,738 people in the warning along with 43 schools and 2 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2128980174678925727.png"
   }
  ]
 }
