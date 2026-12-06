@@ -3,8 +3,93 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-06T21:40:25Z",
+ "updated": "2026-12-06T22:09:54Z",
  "posts": [
+  {
+   "id": "2129699696872436086",
+   "time": "2026-12-06T22:09:10Z",
+   "text": "Severe Thunderstorm Warning including Cedartown GA, Rockmart GA and  Aragon GA until 5:45 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129699696872436086",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY42lgQXkAAhXjX.jpg",
+     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 5:45 PM EST. The warning includes Cedartown GA, Rockmart GA and Aragon GA.  This warning is for Northwestern Haralson County in northwestern Georgia and Polk County in northwestern Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 48,760 people in the warning along with 18 schools and 1 hospital.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129699696872436086.png"
+  },
+  {
+   "id": "2129696962865733862",
+   "time": "2026-12-06T21:58:18Z",
+   "text": "Tornado Warning including Peachtree City GA, Newnan GA and  Tyrone GA until 5:30 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129696962865733862",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY40GWgWAAAmTfm.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 5:30 PM EST. The warning includes Peachtree City GA, Newnan GA and Tyrone GA.  This warning is for Northwestern Fayette County in north central Georgia and Central Coweta County in west central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 165,033 people in the warning along with 44 schools and 4 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129696962865733862.png"
+  },
+  {
+   "id": "2129695256987812237",
+   "time": "2026-12-06T21:51:31Z",
+   "text": "Tornado Warning including Whitesville GA until 5:15 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129695256987812237",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY4yjD1X0AAvxmS.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 5:15 PM EST. The warning includes Whitesville GA.  This warning is for Northwestern Harris County in west central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 3,490 people in the warning along with 1 school and 0 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129695256987812237.png"
+  },
+  {
+   "id": "2129693228639076770",
+   "time": "2026-12-06T21:43:28Z",
+   "text": "Tornado Warning continues for Grantville GA and  Corinth GA until 5:00 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129693228639076770",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY4wtAcXsAAU884.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 5:00 PM EST. The warning includes Grantville GA and Corinth GA.  This warning is for Northwestern Troup County. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 4,720 people in the warning along with 0 schools and 0 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129693228639076770.png"
+  },
+  {
+   "id": "2129692781593469156",
+   "time": "2026-12-06T21:41:41Z",
+   "text": "Flash Flood Warning including Ellijay GA, Blue Ridge GA and  McCaysville GA until 10:45 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129692781593469156",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY4wS-nXQAEvj4e.jpg",
+     "alt": "This graphic displays a flash flood warning plotted on a map. The warning is in effect until 10:45 PM EST. The warning includes Ellijay GA, Blue Ridge GA and McCaysville GA.  This warning is for Fannin County in north central Georgia and Gilmer County in north central Georgia. Avoid walking or driving through flood waters! Move immediately to higher ground! There are 44,380 people in the warning along with 10 schools and 2 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129692781593469156.png"
+  },
   {
    "id": "2129692301345567168",
    "time": "2026-12-06T21:39:47Z",
@@ -336,83 +421,6 @@
    "reply": false,
    "images": [],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129635462750798304.png"
-  },
-  {
-   "id": "2129604280097083550",
-   "time": "2026-12-06T15:50:01Z",
-   "text": "A tornado watch has been issued for parts of Alabama, Georgia, North Carolina and Tennessee until 6 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129604280097083550",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY3fzgGX0AAWB2l.jpg",
-     "alt": "This graphic displays Tornado Watch watch number 718 plotted on a map. The watch is in effect until 6:00 PM EST. The watch includes parts of Alabama, Georgia, North Carolina and Tennessee. The threats associated with this watch are a few tornadoes likely, isolated hail up to quarter size possible and scattered gusts up to 70 mph likely. There are 3,640,477 people in the watch along with 917 schools and 83 hospitals.",
-     "w": 1030,
-     "h": 780,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129604280097083550.png"
-  },
-  {
-   "id": "2129588539520078013",
-   "time": "2026-12-06T14:47:28Z",
-   "text": "While showers &amp; isolated storms will be around this morning &amp; early afternoon, the main severe weather hazards will come with a line of storms moving in from the northwest this afternoon into the overnight. Damaging wind gusts (60-70 mph) &amp; a few tornadoes are concerns. \u26a0\ufe0f #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2129588539520078013",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY3Q2GjWwAEOxnq.jpg",
-     "alt": "On the right, a map showing the best guess timing for onset of severe weather. On the left, an overview of the forecast, as well as details on the primary hazards and confidence in the timing.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129588539520078013.png"
-  },
-  {
-   "id": "2129406002818601146",
-   "time": "2026-12-06T02:42:08Z",
-   "text": "With severe weather expected tomorrow, check out this safety checklist to make sure you are prepared before it happens! #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2129406002818601146",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY0ravIWkAA-cCt.jpg",
-     "alt": "An infographic titled \"Safety Checklist\" on a black background featuring five rounded, colored rectangular boxes with icons and severe weather preparedness tips, credited to @NWSAtlanta with the National Weather Service logo in the bottom right corner.\n\nTop-left (red box with a radio icon): \"Have multiple ways to receive weather alerts: WEA, NOAA weather radio, cell phone apps, etc.\"\n\nTop-right (light blue box with a map pin icon): \"Know where you are on a map: Your home, school, and/or work location.\"\n\nMiddle-left (teal box with a clipboard and pencil icon): \"Have a safety plan: Everyone knows where to go & what to do.\"\n\nMiddle-right (orange box with a first-aid kit icon): \"Have an Emergency Kit: In your safe place or readily available.\"\n\nBottom-center (light purple box with a tornado shelter sign icon): \"Know where your safe place is: Home, community shelter, friend\u2019s house, etc.\"",
-     "w": 960,
-     "h": 540,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129406002818601146.png"
-  },
-  {
-   "id": "2129276013041405991",
-   "time": "2026-12-05T18:05:36Z",
-   "text": "The line of storms will bring damaging wind gusts and the potential for tornadoes. These threats will be greatest in the orange- and yellow-shaded areas. Be sure to have a way to receive warnings overnight! #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2129276013041405991",
-   "reply": false,
-   "images": [],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129276013041405991.png"
-  },
-  {
-   "id": "2129276010281537600",
-   "time": "2026-12-05T18:05:35Z",
-   "text": "[Sun. into Mon.] Severe weather? \ud83c\udf29\ud83d\udca8\n\nIsolated severe storms may occur as early as Sun. afternoon, but the main window for severe weather will be Sun. evening into early Mon. morning. A line of storms will move across the area from northwest to southeast. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2129276010281537600",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HYy0m7LXUAAxw9U.jpg",
-     "alt": "National Weather Service Atlanta graphic showing a Severe Thunderstorm Risk for Sunday, December 6, 2026, from 6 PM Sunday to 6 AM Monday. The highest local threat level is 3 out of 5 (Enhanced Risk) across northwest and west-central Georgia\u2014including Dalton, Rome, Jasper, Carrollton, and Atlanta\u2014surrounded by a Level 2 (Slight Risk) including Blairsville, Gainesville, Athens, LaGrange, Griffin, and Columbus, and a Level 1 (Marginal Risk) including Macon, Sandersville, and Americus. A line of thunderstorms will move northwest to southeast Sunday evening into early Monday morning. Detailed threats: damaging winds gusts up to 60 mph; a few tornadoes; and dime-sized hail possible. More information at weather.gov/Atlanta. Updated Saturday, December 5, 2026.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129276010281537600.png"
   }
  ]
 }
