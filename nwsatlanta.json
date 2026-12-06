@@ -3,8 +3,17 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-06T17:42:51Z",
+ "updated": "2026-12-06T18:12:39Z",
  "posts": [
+  {
+   "id": "2129635462750798304",
+   "time": "2026-12-06T17:53:55Z",
+   "text": "*This Watch has been expanded southward as of 12:52 PM EST. Please go to for the latest information*",
+   "url": "https://x.com/NWSAtlanta/status/2129635462750798304",
+   "reply": false,
+   "images": [],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129635462750798304.png"
+  },
   {
    "id": "2129604280097083550",
    "time": "2026-12-06T15:50:01Z",
