@@ -3,8 +3,101 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-07T00:39:33Z",
+ "updated": "2026-12-07T01:13:57Z",
  "posts": [
+  {
+   "id": "2129744688831684702",
+   "time": "2026-12-07T01:07:57Z",
+   "text": "Tornado Warning continues for Greensboro GA, Union Point GA and  Woodville GA until 8:15 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129744688831684702",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5fgX7XoAAZqke.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 8:15 PM EST. The warning includes Greensboro GA, Union Point GA and Woodville GA.  This warning is for East Central Morgan County. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 9,061 people in the warning along with 5 schools and 1 hospital.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129744688831684702.png"
+  },
+  {
+   "id": "2129743393752314080",
+   "time": "2026-12-07T01:02:48Z",
+   "text": "Severe Thunderstorm Warning continues for Peachtree City GA, Union City GA and  Fairburn GA until 8:15 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129743393752314080",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5eU_dWAAAf1_O.jpg",
+     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 8:15 PM EST. The warning includes Peachtree City GA, Union City GA and Fairburn GA.  This warning is for Central Douglas and Coweta Counties. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 233,463 people in the warning along with 51 schools and 2 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129743393752314080.png"
+  },
+  {
+   "id": "2129740454346264786",
+   "time": "2026-12-07T00:51:07Z",
+   "text": "@weathernerdga Thanks for the report! Please keep us updated when you can, and as always, stay safe!",
+   "url": "https://x.com/NWSAtlanta/status/2129740454346264786",
+   "reply": true,
+   "images": []
+  },
+  {
+   "id": "2129740105904529619",
+   "time": "2026-12-07T00:49:44Z",
+   "text": "Tornado Warning including Greensboro GA, Union Point GA and  Woodville GA until 8:15 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129740105904529619",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5bVnMXQAEj_14.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 8:15 PM EST. The warning includes Greensboro GA, Union Point GA and Woodville GA.  This warning is for Central Greene County in east central Georgia, Northwestern Taliaferro County in east central Georgia, East Central Morgan County in north central Georgia and South Central Oglethorpe County in northeastern Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 10,984 people in the warning along with 5 schools and 1 hospital.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129740105904529619.png"
+  },
+  {
+   "id": "2129739804011032948",
+   "time": "2026-12-07T00:48:32Z",
+   "text": "\ud83d\udce2 Metro Atlanta! Flash flooding will become an increasing concern over the next few hours as widespread rain slowly moves across the area. \n\u26a0\ufe0fBe sure to have a way to recieve warnings, and remember, Turn Around, Don't Drown! #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2129739804011032948",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5agbVWQAABTja.jpg",
+     "alt": "Annotated map showing an area of increased concern over the Atlanta Metro.",
+     "w": 1200,
+     "h": 1200,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129739804011032948.png"
+  },
+  {
+   "id": "2129738256568737954",
+   "time": "2026-12-07T00:42:23Z",
+   "text": "Severe Thunderstorm Warning including Peachtree City GA, Newnan GA and  Union City GA until 8:15 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129738256568737954",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5Zp-GWYAAtX3Z.jpg",
+     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 8:15 PM EST. The warning includes Peachtree City GA, Newnan GA and Union City GA.  This warning is for Central Douglas County in north central Georgia, Fayette County in north central Georgia, Southwestern Fulton County in north central Georgia and Coweta County in west central Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 441,801 people in the warning along with 105 schools and 5 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129738256568737954.png"
+  },
   {
    "id": "2129737281149792273",
    "time": "2026-12-07T00:38:31Z",
@@ -327,108 +420,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129702403142226376.png"
-  },
-  {
-   "id": "2129700255859917124",
-   "time": "2026-12-06T22:11:23Z",
-   "text": "Tornado Warning continues for Newnan GA, Tyrone GA and  East Newnan GA until 5:30 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129700255859917124",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY43GBfWEAA8WpD.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 5:30 PM EST. The warning includes Newnan GA, Tyrone GA and East Newnan GA.  This warning is for Northwestern Fayette and Northeastern Coweta Counties. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 124,490 people in the warning along with 33 schools and 4 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129700255859917124.png"
-  },
-  {
-   "id": "2129699696872436086",
-   "time": "2026-12-06T22:09:10Z",
-   "text": "Severe Thunderstorm Warning including Cedartown GA, Rockmart GA and  Aragon GA until 5:45 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129699696872436086",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY42lgQXkAAhXjX.jpg",
-     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 5:45 PM EST. The warning includes Cedartown GA, Rockmart GA and Aragon GA.  This warning is for Northwestern Haralson County in northwestern Georgia and Polk County in northwestern Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 48,760 people in the warning along with 18 schools and 1 hospital.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129699696872436086.png"
-  },
-  {
-   "id": "2129696962865733862",
-   "time": "2026-12-06T21:58:18Z",
-   "text": "Tornado Warning including Peachtree City GA, Newnan GA and  Tyrone GA until 5:30 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129696962865733862",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY40GWgWAAAmTfm.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 5:30 PM EST. The warning includes Peachtree City GA, Newnan GA and Tyrone GA.  This warning is for Northwestern Fayette County in north central Georgia and Central Coweta County in west central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 165,033 people in the warning along with 44 schools and 4 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129696962865733862.png"
-  },
-  {
-   "id": "2129695256987812237",
-   "time": "2026-12-06T21:51:31Z",
-   "text": "Tornado Warning including Whitesville GA until 5:15 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129695256987812237",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4yjD1X0AAvxmS.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 5:15 PM EST. The warning includes Whitesville GA.  This warning is for Northwestern Harris County in west central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 3,490 people in the warning along with 1 school and 0 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129695256987812237.png"
-  },
-  {
-   "id": "2129693228639076770",
-   "time": "2026-12-06T21:43:28Z",
-   "text": "Tornado Warning continues for Grantville GA and  Corinth GA until 5:00 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129693228639076770",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4wtAcXsAAU884.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 5:00 PM EST. The warning includes Grantville GA and Corinth GA.  This warning is for Northwestern Troup County. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 4,720 people in the warning along with 0 schools and 0 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129693228639076770.png"
-  },
-  {
-   "id": "2129692781593469156",
-   "time": "2026-12-06T21:41:41Z",
-   "text": "Flash Flood Warning including Ellijay GA, Blue Ridge GA and  McCaysville GA until 10:45 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129692781593469156",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4wS-nXQAEvj4e.jpg",
-     "alt": "This graphic displays a flash flood warning plotted on a map. The warning is in effect until 10:45 PM EST. The warning includes Ellijay GA, Blue Ridge GA and McCaysville GA.  This warning is for Fannin County in north central Georgia and Gilmer County in north central Georgia. Avoid walking or driving through flood waters! Move immediately to higher ground! There are 44,380 people in the warning along with 10 schools and 2 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129692781593469156.png"
   }
  ]
 }
