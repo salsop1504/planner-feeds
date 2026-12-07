@@ -3,8 +3,76 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-06T23:41:02Z",
+ "updated": "2026-12-07T00:06:09Z",
  "posts": [
+  {
+   "id": "2129728728305418389",
+   "time": "2026-12-07T00:04:31Z",
+   "text": "Tornado Warning continues for Yatesville GA and  Culloden GA until 7:15 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129728728305418389",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5Q_WlWcAAGw1z.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 7:15 PM EST. The warning includes Yatesville GA and Culloden GA. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 741 people in the warning along with 0 schools and 0 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129728728305418389.png"
+  },
+  {
+   "id": "2129726722572509518",
+   "time": "2026-12-06T23:56:33Z",
+   "text": "Tornado Warning continues for Yatesville GA and  Culloden GA until 7:15 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129726722572509518",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5PKjmXkAAxzp5.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 7:15 PM EST. The warning includes Yatesville GA and Culloden GA.  This warning is for Northeastern Talbot County. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 1,082 people in the warning along with 0 schools and 0 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129726722572509518.png"
+  },
+  {
+   "id": "2129725224300011768",
+   "time": "2026-12-06T23:50:36Z",
+   "text": "Tornado Warning including Yatesville GA, Culloden GA and  Musella GA until 7:15 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129725224300011768",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5NzZuXQAAS7v4.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 7:15 PM EST. The warning includes Yatesville GA, Culloden GA and Musella GA.  This warning is for Northwestern Crawford County in central Georgia, Southwestern Monroe County in central Georgia, Northeastern Talbot County in west central Georgia and Southeastern Upson County in west central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 2,314 people in the warning along with 0 schools and 0 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129725224300011768.png"
+  },
+  {
+   "id": "2129723016858759446",
+   "time": "2026-12-06T23:41:50Z",
+   "text": "Severe Thunderstorm Warning including Atlanta GA, Sandy Springs GA and  Roswell GA until 7:30 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129723016858759446",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5Ly5NX0AAqXVy.jpg",
+     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 7:30 PM EST. The warning includes Atlanta GA, Sandy Springs GA and Roswell GA.  This warning is for Southeastern Cherokee County in north central Georgia, Cobb County in north central Georgia, Northwestern DeKalb County in north central Georgia, Douglas County in north central Georgia, Southwestern Forsyth County in north central Georgia, Fulton County in north central Georgia, Central Gwinnett County in north central Georgia, Southwestern Hall County in north central Georgia, Northeastern Carroll County in northwestern Georgia and Southeastern Paulding County in northwestern Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 3,154,044 people in the warning along with 524 schools and 37 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129723016858759446.png"
+  },
   {
    "id": "2129719886062489866",
    "time": "2026-12-06T23:29:23Z",
@@ -361,74 +429,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129682118653427863.png"
-  },
-  {
-   "id": "2129678673112387687",
-   "time": "2026-12-06T20:45:37Z",
-   "text": "Flash Flood Warning including Dalton GA, Fort Oglethorpe GA and  LaFayette GA until 9:45 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129678673112387687",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4jdwPXQAASipg.jpg",
-     "alt": "This graphic displays a flash flood warning plotted on a map. The warning is in effect until 9:45 PM EST. The warning includes Dalton GA, Fort Oglethorpe GA and LaFayette GA.  This warning is for Catoosa County in northwestern Georgia, Chattooga County in northwestern Georgia, Dade County in northwestern Georgia, Murray County in northwestern Georgia, Walker County in northwestern Georgia and Whitfield County in northwestern Georgia. Avoid walking or driving through flood waters! Move immediately to higher ground! There are 302,461 people in the warning along with 102 schools and 5 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129678673112387687.png"
-  },
-  {
-   "id": "2129678280349385002",
-   "time": "2026-12-06T20:44:04Z",
-   "text": "Tornado Warning continues for Blue Ridge GA and  Cherry Log GA until 4:00 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129678280349385002",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4jG5uWcAAvhee.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 4:00 PM EST. The warning includes Blue Ridge GA and Cherry Log GA.  This warning is for Southern Murray and Southeastern Whitfield Counties. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 16,745 people in the warning along with 4 schools and 1 hospital.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129678280349385002.png"
-  },
-  {
-   "id": "2129673986988548604",
-   "time": "2026-12-06T20:27:00Z",
-   "text": "Tornado Warning including Calhoun GA, Summerville GA and  Resaca GA until 4:15 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129673986988548604",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4fM_FXkAEmS5e.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 4:15 PM EST. The warning includes Calhoun GA, Summerville GA and Resaca GA.  This warning is for Central Chattooga County in northwestern Georgia, Northeastern Floyd County in northwestern Georgia, Northwestern Gordon County in northwestern Georgia, Southwestern Murray County in northwestern Georgia and South Central Whitfield County in northwestern Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 38,411 people in the warning along with 15 schools and 2 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129673986988548604.png"
-  },
-  {
-   "id": "2129672996398743605",
-   "time": "2026-12-06T20:23:04Z",
-   "text": "Severe Thunderstorm Warning including Calhoun GA, Summerville GA and  Trion GA until 4:00 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129672996398743605",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4eTUHW0AA-5lj.jpg",
-     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 4:00 PM EST. The warning includes Calhoun GA, Summerville GA and Trion GA.  This warning is for Chattooga County in northwestern Georgia, Northern Floyd County in northwestern Georgia, Western Gordon County in northwestern Georgia, Southeastern Walker County in northwestern Georgia and South Central Whitfield County in northwestern Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 64,802 people in the warning along with 23 schools and 2 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129672996398743605.png"
   }
  ]
 }
