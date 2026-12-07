@@ -3,8 +3,17 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-07T18:40:40Z",
+ "updated": "2026-12-07T20:34:15Z",
  "posts": [
+  {
+   "id": "2130035325762486456",
+   "time": "2026-12-07T20:22:50Z",
+   "text": "Check back later this evening for information on winter weather hazards in Georgia! #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2130035325762486456",
+   "reply": false,
+   "images": [],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130035325762486456.png"
+  },
   {
    "id": "2130001375006482633",
    "time": "2026-12-07T18:07:55Z",
@@ -403,23 +412,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129719886062489866.png"
-  },
-  {
-   "id": "2129716142591602695",
-   "time": "2026-12-06T23:14:31Z",
-   "text": "Tornado Warning including LaGrange GA and  Gabbettville GA until 6:45 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129716142591602695",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY5FixWX0AAcZNz.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 6:45 PM EST. The warning includes LaGrange GA and Gabbettville GA.  This warning is for Northwestern Harris County in west central Georgia and Southern Troup County in west central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 61,041 people in the warning along with 17 schools and 2 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129716142591602695.png"
   }
  ]
 }
