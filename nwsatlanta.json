@@ -3,8 +3,42 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-07T05:41:29Z",
+ "updated": "2026-12-07T18:40:40Z",
  "posts": [
+  {
+   "id": "2130001375006482633",
+   "time": "2026-12-07T18:07:55Z",
+   "text": "If you have any damage you would like to report (i.e. downed trees, powerlines, structural damage) please feel free to share that with us. Any information is valuable and helps us during the post-storm evaluation process. #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2130001375006482633",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY9IkjMXoAAvg9-.jpg",
+     "alt": "This graphic entitled 'Share Your Severe Weather Reports & Pictures' made by the Weather Service Atlanta Peachtree City office, gives you information about what to report and ways to reports on the left hand side. On the right hand side of the image, you can find more detailed information about what to report and how to report for certain weather phenomena. ",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130001375006482633.png"
+  },
+  {
+   "id": "2130001371852087483",
+   "time": "2026-12-07T18:07:55Z",
+   "text": "Our work continues even after the storms are over. One of our meteorologists is currently surveying storm damage in Bartow County to determine if the damage  was a result of a tornado. This process can be quite extensive &amp; we appreciate your patience as we investigate.  #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2130001371852087483",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY9GibGWgAATCRl.jpg",
+     "alt": "This graphic entitled 'Understanding Storm Damage Surveys' made by the Weather Service Atlanta Peachtree City office, provides a brief overview of the storm survey process on the right. A picture of storm damage is displayed on the left hand side. This process can be long and extensive. ",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130001371852087483.png"
+  },
   {
    "id": "2129810042098479285",
    "time": "2026-12-07T05:27:38Z",
@@ -386,40 +420,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129716142591602695.png"
-  },
-  {
-   "id": "2129715134339612957",
-   "time": "2026-12-06T23:10:30Z",
-   "text": "Tornado Warning continues for Zebulon GA, Milner GA and  Concord GA until 6:30 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129715134339612957",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY5EoD6XUAAKIgn.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 6:30 PM EST. The warning includes Zebulon GA, Milner GA and Concord GA.  This warning is for Southeastern Meriwether and Northwestern Upson Counties. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 30,749 people in the warning along with 9 schools and 0 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129715134339612957.png"
-  },
-  {
-   "id": "2129711684356903392",
-   "time": "2026-12-06T22:56:48Z",
-   "text": "Tornado Warning including Zebulon GA, Woodbury GA and  Milner GA until 6:30 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129711684356903392",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY5BfQOXoAAmFrq.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 6:30 PM EST. The warning includes Zebulon GA, Woodbury GA and Milner GA.  This warning is for Northwestern Lamar County in west central Georgia, Southeastern Meriwether County in west central Georgia, Pike County in west central Georgia, South Central Spalding County in west central Georgia and Northwestern Upson County in west central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 34,477 people in the warning along with 10 schools and 0 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129711684356903392.png"
   }
  ]
 }
