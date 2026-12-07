@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-07T21:43:03Z",
+ "updated": "2026-12-07T22:40:29Z",
  "posts": [
+  {
+   "id": "2130066936373584097",
+   "time": "2026-12-07T22:28:27Z",
+   "text": "[Winter Weather Preparedness Week]\n\nAll forms of winter precip occur in Georgia, but not every year (as any GA resident knows!). When enough snow, sleet, &amp;/or freezing rain occur, slick surfaces, hazardous travel, downed trees/power lines &amp; power outages may result. \ud83c\udf28\ud83d\ude97 #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2130066936373584097",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY-ECbKXEAA6OAi.jpg",
+     "alt": "A graphic shows the different types of precipitation (snow, sleet, freezing rain, and rain) and how the vertical temperature profile of the atmosphere determines precipitation type.",
+     "w": 1200,
+     "h": 774,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130066936373584097.png"
+  },
   {
    "id": "2130052774658470157",
    "time": "2026-12-07T21:32:10Z",
@@ -386,23 +403,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129725224300011768.png"
-  },
-  {
-   "id": "2129723016858759446",
-   "time": "2026-12-06T23:41:50Z",
-   "text": "Severe Thunderstorm Warning including Atlanta GA, Sandy Springs GA and  Roswell GA until 7:30 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129723016858759446",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY5Ly5NX0AAqXVy.jpg",
-     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 7:30 PM EST. The warning includes Atlanta GA, Sandy Springs GA and Roswell GA.  This warning is for Southeastern Cherokee County in north central Georgia, Cobb County in north central Georgia, Northwestern DeKalb County in north central Georgia, Douglas County in north central Georgia, Southwestern Forsyth County in north central Georgia, Fulton County in north central Georgia, Central Gwinnett County in north central Georgia, Southwestern Hall County in north central Georgia, Northeastern Carroll County in northwestern Georgia and Southeastern Paulding County in northwestern Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 3,154,044 people in the warning along with 524 schools and 37 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129723016858759446.png"
   }
  ]
 }
