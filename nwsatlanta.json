@@ -3,8 +3,42 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-07T01:37:05Z",
+ "updated": "2026-12-07T04:34:23Z",
  "posts": [
+  {
+   "id": "2129795417487425586",
+   "time": "2026-12-07T04:29:31Z",
+   "text": "Tornado Warning continues for Jeffersonville GA and  Bullard GA until 11:45 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129795417487425586",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY6NpJ3WQAAp3dq.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 11:45 PM EST. The warning includes Jeffersonville GA and Bullard GA.  This warning is for Northeastern Houston County. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 2,886 people in the warning along with 3 schools and 0 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129795417487425586.png"
+  },
+  {
+   "id": "2129791736230662316",
+   "time": "2026-12-07T04:14:54Z",
+   "text": "Tornado Warning including Jeffersonville GA, Bonaire GA and  Bullard GA until 11:45 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129791736230662316",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY6KS4fWcAAHx_W.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 11:45 PM EST. The warning includes Jeffersonville GA, Bonaire GA and Bullard GA.  This warning is for Northeastern Houston County in central Georgia and Southern Twiggs County in central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 22,928 people in the warning along with 6 schools and 0 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129791736230662316.png"
+  },
   {
    "id": "2129747491838894558",
    "time": "2026-12-07T01:19:05Z",
@@ -386,40 +420,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129707866168692987.png"
-  },
-  {
-   "id": "2129706256793243954",
-   "time": "2026-12-06T22:35:14Z",
-   "text": "Severe Thunderstorm Warning including Cartersville GA, Rockmart GA and  Euharlee GA until 6:00 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129706256793243954",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY48jUsWEAAMp-X.jpg",
-     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 6:00 PM EST. The warning includes Cartersville GA, Rockmart GA and Euharlee GA.  This warning is for Western Cherokee County in north central Georgia, Southwestern Pickens County in north central Georgia, Bartow County in northwestern Georgia, Northeastern Paulding County in northwestern Georgia and Northeastern Polk County in northwestern Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 140,529 people in the warning along with 32 schools and 1 hospital.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129706256793243954.png"
-  },
-  {
-   "id": "2129704795388666257",
-   "time": "2026-12-06T22:29:25Z",
-   "text": "Severe Thunderstorm Warning including Calhoun GA, Adairsville GA and  Chatsworth GA until 6:00 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129704795388666257",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY47ONuXsAAPwSz.jpg",
-     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 6:00 PM EST. The warning includes Calhoun GA, Adairsville GA and Chatsworth GA.  This warning is for Northwestern Cherokee County in north central Georgia, Western Gilmer County in north central Georgia, Western Pickens County in north central Georgia, Northern Bartow County in northwestern Georgia, East Central Floyd County in northwestern Georgia, Gordon County in northwestern Georgia, Southern Murray County in northwestern Georgia and Southeastern Whitfield County in northwestern Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 199,666 people in the warning along with 54 schools and 5 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129704795388666257.png"
   }
  ]
 }
