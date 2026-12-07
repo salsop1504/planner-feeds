@@ -3,8 +3,127 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-07T00:06:09Z",
+ "updated": "2026-12-07T00:39:33Z",
  "posts": [
+  {
+   "id": "2129737281149792273",
+   "time": "2026-12-07T00:38:31Z",
+   "text": "Flash Flood Warning including Sandy Springs GA, Roswell GA and  Johns Creek GA until 1:30 AM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129737281149792273",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5YxI-WkAACCsM.jpg",
+     "alt": "This graphic displays a flash flood warning plotted on a map. The warning is in effect until 1:30 AM EST. The warning includes Sandy Springs GA, Roswell GA and Johns Creek GA.  This warning is for Cobb County in north central Georgia, Northwestern DeKalb County in north central Georgia, Douglas County in north central Georgia, Northeastern Fulton County in north central Georgia, West Central Gwinnett County in north central Georgia and Southeastern Paulding County in northwestern Georgia. Avoid walking or driving through flood waters! Move immediately to higher ground! There are 1,515,965 people in the warning along with 241 schools and 16 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129737281149792273.png"
+  },
+  {
+   "id": "2129736733080121532",
+   "time": "2026-12-07T00:36:20Z",
+   "text": "Tornado Warning continues for Greensboro GA, Buckhead GA and  Swords GA until 8:00 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129736733080121532",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5YRQ3W8AAJA2t.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 8:00 PM EST. The warning includes Greensboro GA, Buckhead GA and Swords GA.  This warning is for Northeastern Jasper County. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 19,196 people in the warning along with 5 schools and 1 hospital.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129736733080121532.png"
+  },
+  {
+   "id": "2129733847596065261",
+   "time": "2026-12-07T00:24:52Z",
+   "text": "Tornado Warning including Greensboro GA, Shady Dale GA and  Buckhead GA until 8:00 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129733847596065261",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5VpVTXUAA72bW.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 8:00 PM EST. The warning includes Greensboro GA, Shady Dale GA and Buckhead GA.  This warning is for Northeastern Jasper County in central Georgia, Northwestern Putnam County in central Georgia, Southwestern Greene County in east central Georgia and Southern Morgan County in north central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 20,542 people in the warning along with 5 schools and 1 hospital.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129733847596065261.png"
+  },
+  {
+   "id": "2129732772948316442",
+   "time": "2026-12-07T00:20:36Z",
+   "text": "Tornado Warning continues for Shady Dale GA and  Godfrey GA until 7:30 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129732772948316442",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5UqyUXwAApfvw.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 7:30 PM EST. The warning includes Shady Dale GA and Godfrey GA. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 2,281 people in the warning along with 0 schools and 0 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129732772948316442.png"
+  },
+  {
+   "id": "2129731132191023478",
+   "time": "2026-12-07T00:14:05Z",
+   "text": "Severe Thunderstorm Warning continues for Atlanta GA, Sandy Springs GA and  Roswell GA until 7:30 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129731132191023478",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5TLQ-W8AADd-t.jpg",
+     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 7:30 PM EST. The warning includes Atlanta GA, Sandy Springs GA and Roswell GA.  This warning is for Southeastern Cherokee and Southeastern Paulding Counties. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 2,603,251 people in the warning along with 417 schools and 32 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129731132191023478.png"
+  },
+  {
+   "id": "2129731129586380922",
+   "time": "2026-12-07T00:14:04Z",
+   "text": "Tornado Warning including Forsyth GA, Culloden GA and  Smarr GA until 7:30 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129731129586380922",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5TLGdW8AAqpVa.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 7:30 PM EST. The warning includes Forsyth GA, Culloden GA and Smarr GA.  This warning is for Southwestern Monroe County in central Georgia and Southeastern Lamar County in west central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 10,208 people in the warning along with 6 schools and 1 hospital.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129731129586380922.png"
+  },
+  {
+   "id": "2129729482583888193",
+   "time": "2026-12-07T00:07:31Z",
+   "text": "Tornado Warning including Monticello GA, Shady Dale GA and  Godfrey GA until 7:30 PM EST",
+   "url": "https://x.com/NWSAtlanta/status/2129729482583888193",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY5RrRAXQAAp9e-.jpg",
+     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 7:30 PM EST. The warning includes Monticello GA, Shady Dale GA and Godfrey GA.  This warning is for Central Jasper County in central Georgia, Northwestern Putnam County in central Georgia and South Central Morgan County in north central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 6,697 people in the warning along with 4 schools and 1 hospital.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129729482583888193.png"
+  },
   {
    "id": "2129728728305418389",
    "time": "2026-12-07T00:04:31Z",
@@ -310,125 +429,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129692781593469156.png"
-  },
-  {
-   "id": "2129692301345567168",
-   "time": "2026-12-06T21:39:47Z",
-   "text": "Severe Thunderstorm Warning including Rome GA, Calhoun GA and  Adairsville GA until 5:30 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129692301345567168",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4v3ABXMAAjcAs.jpg",
-     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 5:30 PM EST. The warning includes Rome GA, Calhoun GA and Adairsville GA.  This warning is for Western Bartow County in northwestern Georgia, Chattooga County in northwestern Georgia, Floyd County in northwestern Georgia and Gordon County in northwestern Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 197,382 people in the warning along with 71 schools and 6 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129692301345567168.png"
-  },
-  {
-   "id": "2129690203866460553",
-   "time": "2026-12-06T21:31:26Z",
-   "text": "Tornado Warning including Corinth GA until 5:00 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129690203866460553",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4t84KXwAAdTWz.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 5:00 PM EST. The warning includes Corinth GA.  This warning is for Southwestern Coweta County in west central Georgia, Southern Heard County in west central Georgia and Northwestern Troup County in west central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 5,366 people in the warning along with 0 schools and 0 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129690203866460553.png"
-  },
-  {
-   "id": "2129688399799865683",
-   "time": "2026-12-06T21:24:16Z",
-   "text": "Severe Thunderstorm Warning continues for Carrollton GA, Chattahoochee Hills GA and  Clem GA until 4:45 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129688399799865683",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4sT64XcAA2_sn.jpg",
-     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 4:45 PM EST. The warning includes Carrollton GA, Chattahoochee Hills GA and Clem GA.  This warning is for Northwestern Coweta and North Central Heard Counties. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 70,457 people in the warning along with 22 schools and 1 hospital.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129688399799865683.png"
-  },
-  {
-   "id": "2129685794344304780",
-   "time": "2026-12-06T21:13:55Z",
-   "text": "Severe Thunderstorm Warning including Franklin GA, Evansville AL and  Corinth GA until 4:45 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129685794344304780",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4p8O1XkAAUJF3.jpg",
-     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 4:45 PM EST. The warning includes Franklin GA, Evansville AL and Corinth GA.  This warning is for Southern Heard County in west central Georgia and Northern Troup County in west central Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 9,746 people in the warning along with 4 schools and 0 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129685794344304780.png"
-  },
-  {
-   "id": "2129684750180770204",
-   "time": "2026-12-06T21:09:46Z",
-   "text": "Severe Thunderstorm Warning including Carrollton GA, Palmetto GA and  Chattahoochee Hills GA until 4:45 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129684750180770204",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4o_e4XIAA1TXw.jpg",
-     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 4:45 PM EST. The warning includes Carrollton GA, Palmetto GA and Chattahoochee Hills GA.  This warning is for Southwestern Douglas County in north central Georgia, Southwestern Fulton County in north central Georgia, Southeastern Carroll County in northwestern Georgia, Northwestern Coweta County in west central Georgia and North Central Heard County in west central Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 95,684 people in the warning along with 26 schools and 1 hospital.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129684750180770204.png"
-  },
-  {
-   "id": "2129682702957724015",
-   "time": "2026-12-06T21:01:38Z",
-   "text": "Severe Thunderstorm Warning including Blue Ridge GA, McCaysville GA and  Epworth GA until 4:15 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129682702957724015",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4nIUQXQAAVl9R.jpg",
-     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 4:15 PM EST. The warning includes Blue Ridge GA, McCaysville GA and Epworth GA.  This warning is for Northeastern Fannin County in north central Georgia and Northwestern Union County in north central Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 18,109 people in the warning along with 5 schools and 1 hospital.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129682702957724015.png"
-  },
-  {
-   "id": "2129682118653427863",
-   "time": "2026-12-06T20:59:19Z",
-   "text": "Severe Thunderstorm Warning including Dalton GA, LaFayette GA and  Chatsworth GA until 4:45 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129682118653427863",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY4mmUnXsAAz4PW.jpg",
-     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 4:45 PM EST. The warning includes Dalton GA, LaFayette GA and Chatsworth GA.  This warning is for Central Catoosa County in northwestern Georgia, Northern Chattooga County in northwestern Georgia, Southwestern Dade County in northwestern Georgia, Northwestern Murray County in northwestern Georgia, Walker County in northwestern Georgia and Whitfield County in northwestern Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 188,763 people in the warning along with 61 schools and 3 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129682118653427863.png"
   }
  ]
 }
