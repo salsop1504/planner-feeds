@@ -3,8 +3,39 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-08T14:07:48Z",
+ "updated": "2026-12-08T22:36:59Z",
  "posts": [
+  {
+   "id": "2130426835012087859",
+   "time": "2026-12-08T22:18:33Z",
+   "text": "Here is the latest information regarding the Paulding County Tornado on 12/5 and the Murray and Bartow County Tornadoes on 12/6. \nFor an in-depth review, please refer to the Public Information Statement on our webpage. #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2130426835012087859",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HZDLxN3XcAAZukg.jpg",
+     "alt": "This image titled 'EF0 Tornado In Paulding County' created by the National Weather Service Peachtree City Atlanta Office shows the track of this tornado on a gray scale map on the right and damage survey result details such as estimated peak wind and path length in a chart on the left side. ",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HZDL1SgXsAAYTEQ.jpg",
+     "alt": "This image titled 'EF1 Tornado In Murray County' created by the National Weather Service Peachtree City Atlanta Office shows the track of this tornado on a gray scale map on the right and damage survey result details such as estimated peak wind and path length in a chart on the left side. ",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HZDL4tEXAAACePM.jpg",
+     "alt": "This image titled 'EF1 Tornado In Bartow County' created by the National Weather Service Peachtree City Atlanta Office shows the track of this tornado on a gray scale map on the right and damage survey result details such as estimated peak wind and path length in a chart on the left side. ",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130426835012087859.png"
+  },
   {
    "id": "2130301371887001969",
    "time": "2026-12-08T14:00:00Z",
@@ -386,23 +417,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129729482583888193.png"
-  },
-  {
-   "id": "2129728728305418389",
-   "time": "2026-12-07T00:04:31Z",
-   "text": "Tornado Warning continues for Yatesville GA and  Culloden GA until 7:15 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129728728305418389",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY5Q_WlWcAAGw1z.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 7:15 PM EST. The warning includes Yatesville GA and Culloden GA. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 741 people in the warning along with 0 schools and 0 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129728728305418389.png"
   }
  ]
 }
