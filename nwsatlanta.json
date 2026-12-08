@@ -3,8 +3,42 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-07T22:40:29Z",
+ "updated": "2026-12-08T14:07:48Z",
  "posts": [
+  {
+   "id": "2130301371887001969",
+   "time": "2026-12-08T14:00:00Z",
+   "text": "[Winter Weather Preparedness Week - Day 2] #gawx \n \n\u26a0\ufe0f Watch = be prepared \u27a1 monitor the forecast, consider changing travel plans\n\u203c\ufe0f Warning = take action \u27a1 delay travel until conditions improve",
+   "url": "https://x.com/NWSAtlanta/status/2130301371887001969",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HY_ocVZWUAAjiZ0.jpg",
+     "alt": "A graphic from the National Weather Service describes the difference between a Winter Storm Watch and a Winter Storm Warning.",
+     "w": 2500,
+     "h": 1406,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130301371887001969.png"
+  },
+  {
+   "id": "2130298862053072908",
+   "time": "2026-12-08T13:50:02Z",
+   "text": "Temperatures will be seasonable through the weekend for north and central Georgia. Mostly sunny conditions are expected today, with scattered showers through mid-week before drying out Thursday afternoon through Saturday. #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2130298862053072908",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HZBXhnvWgAAfsbE.jpg",
+     "alt": "5-day forecast for north and central Georgia showing seasonable temperatures, mostly sunny skies today, mid-week showers, and dry weather returning Thursday afternoon through Saturday.",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130298862053072908.png"
+  },
   {
    "id": "2130066936373584097",
    "time": "2026-12-07T22:28:27Z",
@@ -369,40 +403,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129728728305418389.png"
-  },
-  {
-   "id": "2129726722572509518",
-   "time": "2026-12-06T23:56:33Z",
-   "text": "Tornado Warning continues for Yatesville GA and  Culloden GA until 7:15 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129726722572509518",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY5PKjmXkAAxzp5.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 7:15 PM EST. The warning includes Yatesville GA and Culloden GA.  This warning is for Northeastern Talbot County. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 1,082 people in the warning along with 0 schools and 0 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129726722572509518.png"
-  },
-  {
-   "id": "2129725224300011768",
-   "time": "2026-12-06T23:50:36Z",
-   "text": "Tornado Warning including Yatesville GA, Culloden GA and  Musella GA until 7:15 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129725224300011768",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY5NzZuXQAAS7v4.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 7:15 PM EST. The warning includes Yatesville GA, Culloden GA and Musella GA.  This warning is for Northwestern Crawford County in central Georgia, Southwestern Monroe County in central Georgia, Northeastern Talbot County in west central Georgia and Southeastern Upson County in west central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 2,314 people in the warning along with 0 schools and 0 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129725224300011768.png"
   }
  ]
 }
