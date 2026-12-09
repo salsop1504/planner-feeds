@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-09T01:42:51Z",
+ "updated": "2026-12-09T04:36:18Z",
  "posts": [
   {
    "id": "2130426835012087859",
@@ -154,40 +154,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129810042098479285.png"
-  },
-  {
-   "id": "2129795417487425586",
-   "time": "2026-12-07T04:29:31Z",
-   "text": "Tornado Warning continues for Jeffersonville GA and  Bullard GA until 11:45 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129795417487425586",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY6NpJ3WQAAp3dq.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 11:45 PM EST. The warning includes Jeffersonville GA and Bullard GA.  This warning is for Northeastern Houston County. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 2,886 people in the warning along with 3 schools and 0 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129795417487425586.png"
-  },
-  {
-   "id": "2129791736230662316",
-   "time": "2026-12-07T04:14:54Z",
-   "text": "Tornado Warning including Jeffersonville GA, Bonaire GA and  Bullard GA until 11:45 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129791736230662316",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY6KS4fWcAAHx_W.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 11:45 PM EST. The warning includes Jeffersonville GA, Bonaire GA and Bullard GA.  This warning is for Northeastern Houston County in central Georgia and Southern Twiggs County in central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 22,928 people in the warning along with 6 schools and 0 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129791736230662316.png"
   }
  ]
 }
