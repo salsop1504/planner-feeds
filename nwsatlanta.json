@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-09T14:07:35Z",
+ "updated": "2026-12-09T18:11:52Z",
  "posts": [
   {
    "id": "2130663512879812784",
@@ -120,40 +120,6 @@
    "reply": false,
    "images": [],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130035325762486456.png"
-  },
-  {
-   "id": "2130001375006482633",
-   "time": "2026-12-07T18:07:55Z",
-   "text": "If you have any damage you would like to report (i.e. downed trees, powerlines, structural damage) please feel free to share that with us. Any information is valuable and helps us during the post-storm evaluation process. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2130001375006482633",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY9IkjMXoAAvg9-.jpg",
-     "alt": "This graphic entitled 'Share Your Severe Weather Reports & Pictures' made by the Weather Service Atlanta Peachtree City office, gives you information about what to report and ways to reports on the left hand side. On the right hand side of the image, you can find more detailed information about what to report and how to report for certain weather phenomena. ",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130001375006482633.png"
-  },
-  {
-   "id": "2130001371852087483",
-   "time": "2026-12-07T18:07:55Z",
-   "text": "Our work continues even after the storms are over. One of our meteorologists is currently surveying storm damage in Bartow County to determine if the damage  was a result of a tornado. This process can be quite extensive &amp; we appreciate your patience as we investigate.  #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2130001371852087483",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY9GibGWgAATCRl.jpg",
-     "alt": "This graphic entitled 'Understanding Storm Damage Surveys' made by the Weather Service Atlanta Peachtree City office, provides a brief overview of the storm survey process on the right. A picture of storm damage is displayed on the left hand side. This process can be long and extensive. ",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130001371852087483.png"
   }
  ]
 }
