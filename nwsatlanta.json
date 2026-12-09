@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-09T20:43:42Z",
+ "updated": "2026-12-09T21:42:53Z",
  "posts": [
   {
    "id": "2130663512879812784",
@@ -103,14 +103,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130066936373584097.png"
-  },
-  {
-   "id": "2130052774658470157",
-   "time": "2026-12-07T21:32:10Z",
-   "text": "@TayaStephen Hi Taya! Yes, we have a survey planned for Murray County tomorrow (time TBD).",
-   "url": "https://x.com/NWSAtlanta/status/2130052774658470157",
-   "reply": true,
-   "images": []
   }
  ]
 }
