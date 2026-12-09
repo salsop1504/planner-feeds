@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-09T04:36:18Z",
+ "updated": "2026-12-09T05:34:27Z",
  "posts": [
   {
    "id": "2130426835012087859",
@@ -137,23 +137,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130001371852087483.png"
-  },
-  {
-   "id": "2129810042098479285",
-   "time": "2026-12-07T05:27:38Z",
-   "text": "Flash Flood Warning including Warner Robins GA, Perry GA and  Centerville GA until 6:30 AM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129810042098479285",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY6a8b3XIAEwLJX.jpg",
-     "alt": "This graphic displays a flash flood warning plotted on a map. The warning is in effect until 6:30 AM EST. The warning includes Warner Robins GA, Perry GA and Centerville GA.  This warning is for Northern Houston County in central Georgia, Northeastern Peach County in central Georgia and Central Twiggs County in central Georgia. Avoid walking or driving through flood waters! Move immediately to higher ground! There are 159,625 people in the warning along with 43 schools and 1 hospital.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129810042098479285.png"
   }
  ]
 }
