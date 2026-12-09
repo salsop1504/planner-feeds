@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-09T18:11:52Z",
+ "updated": "2026-12-09T20:43:42Z",
  "posts": [
   {
    "id": "2130663512879812784",
@@ -111,15 +111,6 @@
    "url": "https://x.com/NWSAtlanta/status/2130052774658470157",
    "reply": true,
    "images": []
-  },
-  {
-   "id": "2130035325762486456",
-   "time": "2026-12-07T20:22:50Z",
-   "text": "Check back later this evening for information on winter weather hazards in Georgia! #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2130035325762486456",
-   "reply": false,
-   "images": [],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130035325762486456.png"
   }
  ]
 }
