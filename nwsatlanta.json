@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-08T22:36:59Z",
+ "updated": "2026-12-09T00:36:50Z",
  "posts": [
   {
    "id": "2130426835012087859",
@@ -315,108 +315,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129737281149792273.png"
-  },
-  {
-   "id": "2129736733080121532",
-   "time": "2026-12-07T00:36:20Z",
-   "text": "Tornado Warning continues for Greensboro GA, Buckhead GA and  Swords GA until 8:00 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129736733080121532",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY5YRQ3W8AAJA2t.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 8:00 PM EST. The warning includes Greensboro GA, Buckhead GA and Swords GA.  This warning is for Northeastern Jasper County. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 19,196 people in the warning along with 5 schools and 1 hospital.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129736733080121532.png"
-  },
-  {
-   "id": "2129733847596065261",
-   "time": "2026-12-07T00:24:52Z",
-   "text": "Tornado Warning including Greensboro GA, Shady Dale GA and  Buckhead GA until 8:00 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129733847596065261",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY5VpVTXUAA72bW.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 8:00 PM EST. The warning includes Greensboro GA, Shady Dale GA and Buckhead GA.  This warning is for Northeastern Jasper County in central Georgia, Northwestern Putnam County in central Georgia, Southwestern Greene County in east central Georgia and Southern Morgan County in north central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 20,542 people in the warning along with 5 schools and 1 hospital.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129733847596065261.png"
-  },
-  {
-   "id": "2129732772948316442",
-   "time": "2026-12-07T00:20:36Z",
-   "text": "Tornado Warning continues for Shady Dale GA and  Godfrey GA until 7:30 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129732772948316442",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY5UqyUXwAApfvw.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 7:30 PM EST. The warning includes Shady Dale GA and Godfrey GA. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 2,281 people in the warning along with 0 schools and 0 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129732772948316442.png"
-  },
-  {
-   "id": "2129731132191023478",
-   "time": "2026-12-07T00:14:05Z",
-   "text": "Severe Thunderstorm Warning continues for Atlanta GA, Sandy Springs GA and  Roswell GA until 7:30 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129731132191023478",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY5TLQ-W8AADd-t.jpg",
-     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 7:30 PM EST. The warning includes Atlanta GA, Sandy Springs GA and Roswell GA.  This warning is for Southeastern Cherokee and Southeastern Paulding Counties. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 2,603,251 people in the warning along with 417 schools and 32 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129731132191023478.png"
-  },
-  {
-   "id": "2129731129586380922",
-   "time": "2026-12-07T00:14:04Z",
-   "text": "Tornado Warning including Forsyth GA, Culloden GA and  Smarr GA until 7:30 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129731129586380922",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY5TLGdW8AAqpVa.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 7:30 PM EST. The warning includes Forsyth GA, Culloden GA and Smarr GA.  This warning is for Southwestern Monroe County in central Georgia and Southeastern Lamar County in west central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 10,208 people in the warning along with 6 schools and 1 hospital.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129731129586380922.png"
-  },
-  {
-   "id": "2129729482583888193",
-   "time": "2026-12-07T00:07:31Z",
-   "text": "Tornado Warning including Monticello GA, Shady Dale GA and  Godfrey GA until 7:30 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2129729482583888193",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY5RrRAXQAAp9e-.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 7:30 PM EST. The warning includes Monticello GA, Shady Dale GA and Godfrey GA.  This warning is for Central Jasper County in central Georgia, Northwestern Putnam County in central Georgia and South Central Morgan County in north central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 6,697 people in the warning along with 4 schools and 1 hospital.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2129729482583888193.png"
   }
  ]
 }
