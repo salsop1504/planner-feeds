@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-09T21:42:53Z",
+ "updated": "2026-12-09T22:41:15Z",
  "posts": [
   {
    "id": "2130663512879812784",
@@ -86,23 +86,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130298862053072908.png"
-  },
-  {
-   "id": "2130066936373584097",
-   "time": "2026-12-07T22:28:27Z",
-   "text": "[Winter Weather Preparedness Week]\n\nAll forms of winter precip occur in Georgia, but not every year (as any GA resident knows!). When enough snow, sleet, &amp;/or freezing rain occur, slick surfaces, hazardous travel, downed trees/power lines &amp; power outages may result. \ud83c\udf28\ud83d\ude97 #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2130066936373584097",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HY-ECbKXEAA6OAi.jpg",
-     "alt": "A graphic shows the different types of precipitation (snow, sleet, freezing rain, and rain) and how the vertical temperature profile of the atmosphere determines precipitation type.",
-     "w": 1200,
-     "h": 774,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130066936373584097.png"
   }
  ]
 }
