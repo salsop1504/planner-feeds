@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-09T22:41:15Z",
+ "updated": "2026-12-10T01:08:05Z",
  "posts": [
+  {
+   "id": "2130826675135173105",
+   "time": "2026-12-10T00:47:22Z",
+   "text": "\ud83c\udf27\ufe0fLight rain ends later tonight.\n\u27a1\ufe0fOther than a few showers in N. GA (or light snow showers in the mountains) late Thurs - Fri AM, dry weather persists into Sat.\n\ud83e\udd14So when's the next significant chance for rain? Currently, rain chances look to increase late Sun into Mon. #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2130826675135173105",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HZI3MfHWwAEFG6c.jpg",
+     "alt": "On the left is a table of rain chances for a number of cities in north and central Georgia through next Tuesday. On the right is text describing these trends.",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130826675135173105.png"
+  },
   {
    "id": "2130663512879812784",
    "time": "2026-12-09T13:59:01Z",
