@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-10T17:11:26Z",
+ "updated": "2026-12-10T22:38:48Z",
  "posts": [
   {
    "id": "2131070276234314212",
@@ -55,37 +55,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130663512879812784.png"
-  },
-  {
-   "id": "2130426835012087859",
-   "time": "2026-12-08T22:18:33Z",
-   "text": "Here is the latest information regarding the Paulding County Tornado on 12/5 and the Murray and Bartow County Tornadoes on 12/6. \nFor an in-depth review, please refer to the Public Information Statement on our webpage. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2130426835012087859",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HZDLxN3XcAAZukg.jpg",
-     "alt": "This image titled 'EF0 Tornado In Paulding County' created by the National Weather Service Peachtree City Atlanta Office shows the track of this tornado on a gray scale map on the right and damage survey result details such as estimated peak wind and path length in a chart on the left side. ",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/HZDL1SgXsAAYTEQ.jpg",
-     "alt": "This image titled 'EF1 Tornado In Murray County' created by the National Weather Service Peachtree City Atlanta Office shows the track of this tornado on a gray scale map on the right and damage survey result details such as estimated peak wind and path length in a chart on the left side. ",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/HZDL4tEXAAACePM.jpg",
-     "alt": "This image titled 'EF1 Tornado In Bartow County' created by the National Weather Service Peachtree City Atlanta Office shows the track of this tornado on a gray scale map on the right and damage survey result details such as estimated peak wind and path length in a chart on the left side. ",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130426835012087859.png"
   }
  ]
 }
