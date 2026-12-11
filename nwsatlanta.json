@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-11T19:13:57Z",
+ "updated": "2026-12-11T23:10:58Z",
  "posts": [
+  {
+   "id": "2131524435404566931",
+   "time": "2026-12-11T23:00:01Z",
+   "text": "[Winter Weather Preparedness Week] #gawx\n\nHow does a very strong El Ni\u00f1o influence winter conditions in the Southeast?\n\u27a1 usually greater-than-average precip\n\u27a1 greater frequency of storm systems &amp; more cloudy, wet days\n\u27a1 less predictable temperature trends, given other factors",
+   "url": "https://x.com/NWSAtlanta/status/2131524435404566931",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HZRrxp8WsAEe8e_.jpg",
+     "alt": "A graphic from NOAA shows the typical wetter-than-average pattern across the southern United States during an El Ni\u00f1o winter.",
+     "w": 1760,
+     "h": 1170,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2131524435404566931.png"
+  },
   {
    "id": "2131464033358184652",
    "time": "2026-12-11T19:00:00Z",
