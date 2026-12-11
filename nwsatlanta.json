@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-11T02:04:18Z",
+ "updated": "2026-12-11T14:08:14Z",
  "posts": [
   {
    "id": "2131201133309808987",
@@ -55,23 +55,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130826675135173105.png"
-  },
-  {
-   "id": "2130663512879812784",
-   "time": "2026-12-09T13:59:01Z",
-   "text": "Light snow showers possible across parts of the north Georgia mountains Friday morning. Accumulations will generally be light but slippery road conditions possible in the higher elevations. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2130663512879812784",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HZGjLGqWcAAvE9K.jpg",
-     "alt": "National Weather Service Atlanta graphic titled \"Light Snow in the Mountains.\" A map on the left shows the percent chance of 0.1 inches or more of snow on Friday morning across northern Georgia, highlighting high probabilities in the mountains including Brasstown Bald (99%), Cowpen Mountain (85%), Cold Mountain (76%), Blood Mountain (64%), Hiawassee (31%), Blairsville (29%), Nottely Lake (29%), and Suches (17%). Text on the right states: Light snow showers possible across parts of the north Georgia mountains Friday morning. Accumulations expected to be low with totals likely less than 1 inch, with a low (10%) chance for accumulations up to 2 inches in the highest peaks. Localized slippery road conditions in areas of higher elevations during the Friday morning commute are possible.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130663512879812784.png"
   }
  ]
 }
