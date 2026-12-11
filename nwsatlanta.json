@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-11T14:08:14Z",
+ "updated": "2026-12-11T19:13:57Z",
  "posts": [
+  {
+   "id": "2131464033358184652",
+   "time": "2026-12-11T19:00:00Z",
+   "text": "[Winter Weather Preparedness Week] #gawx\n\nFreezing drizzle can cause difficult-to-see ice to form on roads, creating very dangerous travel conditions. When it\u2019s drizzling in the winter, slow down, don\u2019t use cruise control, and keep your distance from other vehicles.",
+   "url": "https://x.com/NWSAtlanta/status/2131464033358184652",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HZRlm95WcAAJgIZ.jpg",
+     "alt": "A graphic shows freezing drizzle accumulating on a car windshield. An explanation of freezing drizzle as a sneaky winter hazard is provided, as well as safety tips.",
+     "w": 2501,
+     "h": 1668,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2131464033358184652.png"
+  },
   {
    "id": "2131201133309808987",
    "time": "2026-12-11T01:35:20Z",
