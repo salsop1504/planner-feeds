@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-10T22:38:48Z",
+ "updated": "2026-12-11T02:04:18Z",
  "posts": [
+  {
+   "id": "2131201133309808987",
+   "time": "2026-12-11T01:35:20Z",
+   "text": "Looking towards the weekend, temperatures will remain near December normals. A brief warmup occurs Sunday into Monday as the next storm system moves through our area. Cooler weather returns into the middle of next week. #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2131201133309808987",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HZOLoWMWQAAUmRS.jpg",
+     "alt": "On the left is a table of forecast temperatures for a number of cities in north and central Georgia over the week ahead. On the right is text describing said temperature trends.",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2131201133309808987.png"
+  },
   {
    "id": "2131070276234314212",
    "time": "2026-12-10T16:55:21Z",
