@@ -3,8 +3,32 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-12T17:10:31Z",
+ "updated": "2026-12-12T19:05:11Z",
  "posts": [
+  {
+   "id": "2131823421646364875",
+   "time": "2026-12-12T18:48:05Z",
+   "text": "\u2614\ufe0fChances for scattered showers will increase from south to north over the course of the day on Sunday. Widespread showers and a few storms are then expected Sunday night through Monday. Highest rainfall amounts of 1-2\" are currently forecast in portions of central and east GA.",
+   "url": "https://x.com/NWSAtlanta/status/2131823421646364875",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HZXBty2W8AAvQaM.jpg",
+     "alt": "",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HZXBvy5WIAA4Kxv.jpg",
+     "alt": "",
+     "w": 1024,
+     "h": 768,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2131823421646364875.png"
+  },
   {
    "id": "2131555733019779578",
    "time": "2026-12-12T01:04:23Z",
