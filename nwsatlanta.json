@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-12T01:13:43Z",
+ "updated": "2026-12-12T17:10:31Z",
  "posts": [
   {
    "id": "2131555733019779578",
@@ -72,23 +72,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2131201133309808987.png"
-  },
-  {
-   "id": "2131070276234314212",
-   "time": "2026-12-10T16:55:21Z",
-   "text": "[Winter Weather Preparedness Week] #gawx\n\nAs winter approaches, there are steps you can take to prepare your home for the cold conditions and rain or wintry precipitation ahead. Learn more at",
-   "url": "https://x.com/NWSAtlanta/status/2131070276234314212",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HZMT7TkWoAAwSlk.jpg",
-     "alt": "A graphic shows ways to winterize your home ahead of cold and/or wet conditions in the winter.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2131070276234314212.png"
   }
  ]
 }
