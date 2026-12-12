@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-11T23:10:58Z",
+ "updated": "2026-12-12T01:13:43Z",
  "posts": [
+  {
+   "id": "2131555733019779578",
+   "time": "2026-12-12T01:04:23Z",
+   "text": "\u27a1\ufe0fDry weather sticks around through Saturday, but our next storm system brings more rain Sunday - Monday.\n\u27a1\ufe0fHeaviest rainfall/main severe risk will be closer to the Gulf Coast, but locally heavy rain will be possible. A few strong storms may also be possible on Monday. #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2131555733019779578",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HZTOa6FWwAAb79_.jpg",
+     "alt": "On the left is text describing the next storm system affecting the area from Sunday to Monday and associated impacts. On the right is a map of probability of at least 1\" of rainfall in north and central Georgia.",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2131555733019779578.png"
+  },
   {
    "id": "2131524435404566931",
    "time": "2026-12-11T23:00:01Z",
@@ -72,23 +89,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2131070276234314212.png"
-  },
-  {
-   "id": "2130826675135173105",
-   "time": "2026-12-10T00:47:22Z",
-   "text": "\ud83c\udf27\ufe0fLight rain ends later tonight.\n\u27a1\ufe0fOther than a few showers in N. GA (or light snow showers in the mountains) late Thurs - Fri AM, dry weather persists into Sat.\n\ud83e\udd14So when's the next significant chance for rain? Currently, rain chances look to increase late Sun into Mon. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2130826675135173105",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HZI3MfHWwAEFG6c.jpg",
-     "alt": "On the left is a table of rain chances for a number of cities in north and central Georgia through next Tuesday. On the right is text describing these trends.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2130826675135173105.png"
   }
  ]
 }
