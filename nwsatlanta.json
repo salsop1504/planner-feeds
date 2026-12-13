@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-13T01:38:08Z",
+ "updated": "2026-12-13T19:05:08Z",
  "posts": [
+  {
+   "id": "2132185270745542816",
+   "time": "2026-12-13T18:45:57Z",
+   "text": "\ud83c\udf27\ufe0fChances for rain showers persist throughout the day today and into Monday. A cold front then moves in bringing cooler than average temperatures across the region. There is then another chance for some isolated rain showers later in the week! #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2132185270745542816",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HZcK1EKWgAAOu2G.jpg",
+     "alt": "A 7 day tabular graphic of expected weather conditions across north and central Georgia this week.",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2132185270745542816.png"
+  },
   {
    "id": "2131823421646364875",
    "time": "2026-12-12T18:48:05Z",
@@ -62,23 +79,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2131524435404566931.png"
-  },
-  {
-   "id": "2131464033358184652",
-   "time": "2026-12-11T19:00:00Z",
-   "text": "[Winter Weather Preparedness Week] #gawx\n\nFreezing drizzle can cause difficult-to-see ice to form on roads, creating very dangerous travel conditions. When it\u2019s drizzling in the winter, slow down, don\u2019t use cruise control, and keep your distance from other vehicles.",
-   "url": "https://x.com/NWSAtlanta/status/2131464033358184652",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HZRlm95WcAAJgIZ.jpg",
-     "alt": "A graphic shows freezing drizzle accumulating on a car windshield. An explanation of freezing drizzle as a sneaky winter hazard is provided, as well as safety tips.",
-     "w": 2501,
-     "h": 1668,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2131464033358184652.png"
   }
  ]
 }
