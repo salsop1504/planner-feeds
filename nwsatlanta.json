@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-13T23:09:49Z",
+ "updated": "2026-12-14T01:09:53Z",
  "posts": [
   {
    "id": "2132185270745542816",
@@ -45,23 +45,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2131823421646364875.png"
-  },
-  {
-   "id": "2131555733019779578",
-   "time": "2026-12-12T01:04:23Z",
-   "text": "\u27a1\ufe0fDry weather sticks around through Saturday, but our next storm system brings more rain Sunday - Monday.\n\u27a1\ufe0fHeaviest rainfall/main severe risk will be closer to the Gulf Coast, but locally heavy rain will be possible. A few strong storms may also be possible on Monday. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2131555733019779578",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HZTOa6FWwAAb79_.jpg",
-     "alt": "On the left is text describing the next storm system affecting the area from Sunday to Monday and associated impacts. On the right is a map of probability of at least 1\" of rainfall in north and central Georgia.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2131555733019779578.png"
   }
  ]
 }
