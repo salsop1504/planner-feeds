@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-14T19:13:10Z",
+ "updated": "2026-12-15T19:10:12Z",
  "posts": [
   {
    "id": "2132548851152089407",
@@ -38,23 +38,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2132378681129505222.png"
-  },
-  {
-   "id": "2132185270745542816",
-   "time": "2026-12-13T18:45:57Z",
-   "text": "\ud83c\udf27\ufe0fChances for rain showers persist throughout the day today and into Monday. A cold front then moves in bringing cooler than average temperatures across the region. There is then another chance for some isolated rain showers later in the week! #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2132185270745542816",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HZcK1EKWgAAOu2G.jpg",
-     "alt": "A 7 day tabular graphic of expected weather conditions across north and central Georgia this week.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2132185270745542816.png"
   }
  ]
 }
