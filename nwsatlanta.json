@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-16T00:06:38Z",
+ "updated": "2026-12-16T08:06:46Z",
  "posts": [
   {
    "id": "2132989758024339944",
@@ -38,23 +38,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2132548851152089407.png"
-  },
-  {
-   "id": "2132378681129505222",
-   "time": "2026-12-14T07:34:29Z",
-   "text": "Tornado Warning including Eastman GA, Godwinsville GA and  Plainfield GA until 2:45 AM EST",
-   "url": "https://x.com/NWSAtlanta/status/2132378681129505222",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HZe7G5nXcAAIhl_.jpg",
-     "alt": "This graphic displays a tornado warning plotted on a map. The warning is in effect until 2:45 AM EST. The warning includes Eastman GA, Godwinsville GA and Plainfield GA.  This warning is for Central Dodge County in central Georgia. The threats associated with this warning are a radar indicated tornado and no hail is expected. There are 12,019 people in the warning along with 8 schools and 1 hospital.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2132378681129505222.png"
   }
  ]
 }
