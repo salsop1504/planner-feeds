@@ -3,8 +3,17 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-16T08:40:06Z",
+ "updated": "2026-12-16T13:43:43Z",
  "posts": [
+  {
+   "id": "2133191108369031289",
+   "time": "2026-12-16T13:22:47Z",
+   "text": "Keeping an eye on the longer-range forecast for a system that could bring heavy precipitation to our area around December 23rd\u201325th. Still plenty of uncertainty at this range, but something to watch! #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2133191108369031289",
+   "reply": false,
+   "images": [],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2133191108369031289.png"
+  },
   {
    "id": "2133112949900186068",
    "time": "2026-12-16T08:12:13Z",
