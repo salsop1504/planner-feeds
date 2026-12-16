@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-16T13:43:43Z",
+ "updated": "2026-12-16T19:10:07Z",
  "posts": [
   {
    "id": "2133191108369031289",
@@ -38,23 +38,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2132989758024339944.png"
-  },
-  {
-   "id": "2132548851152089407",
-   "time": "2026-12-14T18:50:41Z",
-   "text": "Good Afternoon! A line of storms may move through the area overnight Monday into Tuesday. The biggest threat with these storms will be damaging winds, small hail, and the chance for a brief tornado. #GAwx",
-   "url": "https://x.com/NWSAtlanta/status/2132548851152089407",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HZhUzkoXAAAvXO4.jpg",
-     "alt": "A graphic shows an overview of the severe weather chances for Georgia. On the right there is an image highlighting where the risks are higher. The bottom left breaks down the threats and ranks them on a scale from 1 to 5. ",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2132548851152089407.png"
   }
  ]
 }
