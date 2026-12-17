@@ -3,8 +3,32 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-16T19:10:07Z",
+ "updated": "2026-12-17T12:37:38Z",
  "posts": [
+  {
+   "id": "2133531785942245693",
+   "time": "2026-12-17T11:56:31Z",
+   "text": "\ud83c\udf27\ufe0f Showers are moving into NW Georgia this morning and will spread across north Georgia through early afternoon.\n\u2744\ufe0f A light wintry mix could result in minor travel impacts above 2,000 ft. Below 2,000 ft, impacts are not expected as temperatures quickly warm.\n#gawx",
+   "url": "https://x.com/NWSAtlanta/status/2133531785942245693",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HZvS38rXUAAie8W.jpg",
+     "alt": "On the left, a map of the snowfall forecast in northeast GA. On the right, forecast details.",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    },
+    {
+     "url": "https://pbs.twimg.com/tweet_video_thumb/HZvS5qZXEAALqwH.jpg",
+     "alt": "",
+     "w": 1200,
+     "h": 1200,
+     "kind": "animated_gif"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2133531785942245693.png"
+  },
   {
    "id": "2133191108369031289",
    "time": "2026-12-16T13:22:47Z",
