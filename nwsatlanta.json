@@ -3,24 +3,24 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-18T07:09:37Z",
+ "updated": "2026-12-18T08:37:43Z",
  "posts": [
   {
-   "id": "2133820409879355658",
-   "time": "2026-12-18T07:03:24Z",
+   "id": "2133838585824456958",
+   "time": "2026-12-18T08:15:38Z",
    "text": "Fog is expected to further develop across north Georgia through the morning hours today. Visibility may drop below 1/4 mile at times within the advisory, and may last through 10am. Be prepared for poor visibility during the morning commute, especially near sunrise. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2133820409879355658",
+   "url": "https://x.com/NWSAtlanta/status/2133838585824456958",
    "reply": false,
    "images": [
     {
-     "url": "https://pbs.twimg.com/media/HZzaWt8XoAANwP0.jpg",
+     "url": "https://pbs.twimg.com/media/HZzq4sHXsAA0XbH.jpg",
      "alt": "On the left is a discussion of the expected fog hazard through 10am today (Friday), stating visibility may drop below 1/4 mile at times and freezing fog may lead to minor frost on elevated surfaces. The graphic says to be prepared for poor visibility during the morning commute. On the right is a map showing the area under the dense fog advisory which includes much of north GA including the I85 and I20 corridors.",
      "w": 1920,
      "h": 1080,
      "kind": "photo"
     }
    ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2133820409879355658.png"
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2133838585824456958.png"
   },
   {
    "id": "2133732000905281862",
@@ -71,14 +71,6 @@
    "reply": false,
    "images": [],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2133191108369031289.png"
-  },
-  {
-   "id": "2133112949900186068",
-   "time": "2026-12-16T08:12:13Z",
-   "text": "@JacquiJerasTV \ud83c\udf6a\ud83c\udf84",
-   "url": "https://x.com/NWSAtlanta/status/2133112949900186068",
-   "reply": true,
-   "images": []
   }
  ]
 }
