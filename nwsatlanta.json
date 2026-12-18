@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-17T12:37:38Z",
+ "updated": "2026-12-18T00:09:14Z",
  "posts": [
   {
    "id": "2133531785942245693",
@@ -45,23 +45,6 @@
    "url": "https://x.com/NWSAtlanta/status/2133112949900186068",
    "reply": true,
    "images": []
-  },
-  {
-   "id": "2132989758024339944",
-   "time": "2026-12-16T00:02:42Z",
-   "text": "Slight increase to the snowfall forecast across north GA tonight into early Wed AM. Still not expecting impacts outside of elevations above 2000ft which could see up to 0.5\" snow and potentially slick roads.",
-   "url": "https://x.com/NWSAtlanta/status/2132989758024339944",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HZnm2pEW8AAE7jE.jpg",
-     "alt": "",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2132989758024339944.png"
   }
  ]
 }
