@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-19T12:04:34Z",
+ "updated": "2026-12-19T14:08:13Z",
  "posts": [
+  {
+   "id": "2134289622557438460",
+   "time": "2026-12-19T14:07:53Z",
+   "text": "While we didn't quite catch the \"jellyfish\" from the rocket during our balloon launch this morning, we did capture this image of the rocket exhaust plume shortly after. Feel free to share any images you got from north and central Georgia this morning! #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2134289622557438460",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HZ6Es4cXAAAnVea.jpg",
+     "alt": "Picture just before sunrise. Sky is dark with hints of pink near the center of the image. A winding trail of the rocket plume is visible in shades of white, pink, and red in the center of the image. ",
+     "w": 1600,
+     "h": 900,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2134289622557438460.png"
+  },
   {
    "id": "2133969878939738275",
    "time": "2026-12-18T16:57:21Z",
