@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-19T14:08:13Z",
+ "updated": "2026-12-19T23:36:33Z",
  "posts": [
+  {
+   "id": "2134430874787787082",
+   "time": "2026-12-19T23:29:11Z",
+   "text": "We are continuing to monitor the potential for severe weather and flash flooding across our area around the middle of next week. There is still a lot of uncertainty with this system/event, so please stay tuned for forecast updates! #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2134430874787787082",
+   "reply": false,
+   "images": [],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2134430874787787082.png"
+  },
+  {
+   "id": "2134430400223293525",
+   "time": "2026-12-19T23:27:17Z",
+   "text": "@LtAndyNorris Only update is that we are continuing to monitor the potential for severe weather and flash flooding in our area around mid-week. A lot of uncertainty remains, so stay tuned!",
+   "url": "https://x.com/NWSAtlanta/status/2134430400223293525",
+   "reply": true,
+   "images": []
+  },
   {
    "id": "2134289622557438460",
    "time": "2026-12-19T14:07:53Z",
