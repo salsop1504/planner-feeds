@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-20T15:40:57Z",
+ "updated": "2026-12-20T17:07:53Z",
  "posts": [
   {
    "id": "2134669080162361852",
@@ -55,23 +55,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2134289622557438460.png"
-  },
-  {
-   "id": "2133969878939738275",
-   "time": "2026-12-18T16:57:21Z",
-   "text": "Expect seasonably cool conditions through the weekend with morning low temps at or near freezing. Temps will begin to gradually increase starting Sunday ahead of a mid-week storm system. Cold front will move through on Thursday night, bringing colder temps for Christmas. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2133969878939738275",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HZ1iS9TXAAAWc39.jpg",
-     "alt": "On the left of the image is a table showing temperatures for Rome, Atlanta, Athens, Macon, and Columbus from Friday (today) through Friday (Christmas Day next week). On the right, a body of text that is described in the image text. At the bottom is the NWS logo and a statement saying this was updated on Friday, Dec 18th at noon.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2133969878939738275.png"
   }
  ]
 }
