@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-20T08:34:49Z",
+ "updated": "2026-12-20T15:40:57Z",
  "posts": [
+  {
+   "id": "2134669080162361852",
+   "time": "2026-12-20T15:15:43Z",
+   "text": "Temperatures warm briefly to begin the week, ahead of increasing cloud cover and rain chances beginning Tuesday evening. Severe weather and heavy rainfall is possible across much of the region Wednesday into early Thursday. #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2134669080162361852",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HZ_eN0RXkAAkSCY.jpg",
+     "alt": "A graphic displaying the 5-Day Weather outlook for North and Central Georgia from Sunday through Thursday. ",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2134669080162361852.png"
+  },
   {
    "id": "2134430874787787082",
    "time": "2026-12-19T23:29:11Z",
