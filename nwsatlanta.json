@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-19T23:36:33Z",
+ "updated": "2026-12-20T01:37:48Z",
  "posts": [
   {
    "id": "2134430874787787082",
@@ -72,23 +72,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2133838585824456958.png"
-  },
-  {
-   "id": "2133732000905281862",
-   "time": "2026-12-18T01:12:06Z",
-   "text": "Patchy black ice is possible overnight into tomorrow morning as temps fall below freezing in NE Georgia. Roads that were not able to dry out today will be most susceptible to black ice, but plan on slippery road conditions and use caution while traveling in these areas! #GAwx",
-   "url": "https://x.com/NWSAtlanta/status/2133732000905281862",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HZyJPLjXsAAyWfH.jpg",
-     "alt": "NWS Atlanta graphic: Patchy Black Ice, tonight into Friday morning (Updated Dec 17, 2026).   Temperatures across northeast Georgia will fall below freezing tonight into early Friday morning, creating a risk of patchy black ice on wet or damp roads. Less traveled roads, bridges, overpasses, and higher elevations are most susceptible. Plan on slippery conditions and use caution during morning travel.   A map highlights the affected area in far north and northeast Georgia, including near Dalton, Blairsville, and north of Rome and Gainesville. For the latest forecast, visit weather.gov/atlanta.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2133732000905281862.png"
   }
  ]
 }
