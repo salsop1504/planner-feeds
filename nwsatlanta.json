@@ -3,8 +3,32 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-21T14:39:08Z",
+ "updated": "2026-12-21T22:09:02Z",
  "posts": [
+  {
+   "id": "2135131724506071334",
+   "time": "2026-12-21T21:54:06Z",
+   "text": "A strong storm system is expected to impact GA late Tuesday night through Wednesday. Heavy rain, damaging wind gusts (60+ mph), and a tornado or two is possible.  Uncertainty remains on northward extent of the severe threat. Stay tuned for updates as the forecast evolves. #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2135131724506071334",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HaF-lGyWkAAGw5T.jpg",
+     "alt": "National Weather Service Atlanta graphic titled \"Severe Weather Risk \u2013 Wednesday.\" Highest Local Threat Level is 2 out of 5 (yellow). Detailed Threat Information shows Large Hail at level 1 (quarter-sized hail), Damaging Winds at level 2 (gusts up to 60 mph), and Tornadoes at level 2 (a few tornadoes). A map titled \"Severe Weather Outlook Wednesday, December 23, 2026\" shows a 15\u201329% probability of severe weather (yellow) across most of north and central Georgia\u2014including Rome, Atlanta, Carrollton, LaGrange, Columbus, Americus, Macon, Griffin, Madison, Dublin, Sandersville, Abbeville, and Vidalia. A note states location may shift, but confidence remains that severe weather will impact parts of north and central Georgia Wednesday. ",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HaF-lGvXwAAmQc6.jpg",
+     "alt": "National Weather Service Atlanta graphic titled \"Flash Flood Risk \u2013 Wednesday,\" updated Mon Dec 21, 2026 at 9:53 AM. Under \"What to Expect,\" it notes \"Flash/River Flooding Potential: A system bringing widespread rainfall (heavy at times) and storms to the area could lead to flash/river flooding\" on \"Wednesday/Wednesday Night,\" with \"Medium\" forecast confidence. Additional details warn: \"Leaf debris in the fall and early winter can clog storm drains and exacerbate flooding. Pick up leaves before the rainfall arrives!\" A map shows the Risk of Excessive Rainfall, noting the risk area may shift or change size. Most of Georgia\u2014including Atlanta, Athens, Macon, Dublin, Columbus, Albany, Tifton, Valdosta, Waycross, Savannah, Toccoa, and Blairsville\u2014is shaded yellow for a Level 2 Slight Risk (15% chance within 25 miles). Far northwest Georgia, including Rome, and parts of eastern Alabama are shaded green for a Level 1 Marginal Risk (5% chance). ",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2135131724506071334.png"
+  },
   {
    "id": "2134669080162361852",
    "time": "2026-12-20T15:15:43Z",
