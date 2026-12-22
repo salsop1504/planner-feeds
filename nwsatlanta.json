@@ -3,8 +3,32 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-22T18:05:57Z",
+ "updated": "2026-12-22T22:36:07Z",
  "posts": [
+  {
+   "id": "2135499230164693392",
+   "time": "2026-12-22T22:14:26Z",
+   "text": "\u2614\ufe0fRain showers across central Georgia will continue to spread north and east over the course of the evening.\n\u26c8\ufe0fAdditional rounds of showers and storms are expected on Wednesday, bringing a threat for heavy rain, flash flooding, and severe weather during the afternoon and night.",
+   "url": "https://x.com/NWSAtlanta/status/2135499230164693392",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/tweet_video_thumb/HaLQ0M0XEAAW8rJ.jpg",
+     "alt": "",
+     "w": 600,
+     "h": 550,
+     "kind": "animated_gif"
+    },
+    {
+     "url": "https://pbs.twimg.com/media/HaLQ1-aXgAASy5z.jpg",
+     "alt": "",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2135499230164693392.png"
+  },
   {
    "id": "2135430347764514828",
    "time": "2026-12-22T17:40:43Z",
