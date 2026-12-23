@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-23T20:10:18Z",
+ "updated": "2026-12-23T20:35:57Z",
  "posts": [
+  {
+   "id": "2135832493433782544",
+   "time": "2026-12-23T20:18:42Z",
+   "text": "Flash flooding and river flooding remain possibilities through tonight (with the greatest potential across south Georgia) as periods of rainfall continue. Across this area, repeated thunderstorms may lead to pockets of 5 inches or more of rainfall. #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2135832493433782544",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HaQAQFQXkAANbtL.jpg",
+     "alt": "On the left, bullet points regarding the forecast for periods of rainfall (heavy at times) and the potential for flash flooding and/or river flooding. On the right, the excessive rainfall outlook showing where the potential for flash flooding is greatest.",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2135832493433782544.png"
+  },
   {
    "id": "2135785569745621120",
    "time": "2026-12-23T17:12:15Z",
