@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-24T12:42:16Z",
+ "updated": "2026-12-24T16:05:15Z",
  "posts": [
+  {
+   "id": "2136125971833225617",
+   "time": "2026-12-24T15:44:53Z",
+   "text": "We're beginning to receive reports of flurries and/or a light wintry mix across portions of north and west Georgia this morning. \ud83d\udc40 Surface and road temperatures remain above freezing, so accumulations are not expected at this time. Feel free to tag us in your photos! #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2136125971833225617",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HaULMcxXoAAFLUZ.jpg",
+     "alt": "Current radar at lowest altitude (RALA) data from MRMS, with an annotation (in purple) showing where potential flurries/a light wintry mix are possible through the early afternoon. Accumulations are not expected at this time due to warm surface and road temperatures. ",
+     "w": 2700,
+     "h": 1518,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2136125971833225617.png"
+  },
   {
    "id": "2136076070591885696",
    "time": "2026-12-24T12:26:36Z",
@@ -198,30 +215,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2135430347764514828.png"
-  },
-  {
-   "id": "2135399918856790304",
-   "time": "2026-12-22T15:39:49Z",
-   "text": "A strong storm system will move through the area starting tonight through Wednesday night. Expect heavy rainfall with totals of 2\u20133 inches, and localized amounts up to 5 inches possible. Please stay safe on the roads if you\u2019re doing any holiday travel!",
-   "url": "https://x.com/NWSAtlanta/status/2135399918856790304",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HaJ0d0YXQAAeBsS.jpg",
-     "alt": "Graphic on the right shows a Flood Watch issued for most of the forecast area, with rainfall totals of 2\u20133 inches expected and localized amounts up to 5 inches possible. Graphic on the left shows flood safety tips for driving, especially during the holiday period.",
-     "w": 1154,
-     "h": 650,
-     "kind": "photo"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/HaJ1QY7WkAEl6VF.jpg",
-     "alt": "Graphic on the right shows a Flood Watch issued for most of the forecast area, with rainfall totals of 2\u20133 inches expected and localized amounts up to 5 inches possible. Graphic on the left shows flood safety tips for driving, especially during the holiday period.",
-     "w": 1200,
-     "h": 627,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2135399918856790304.png"
   }
  ]
 }
