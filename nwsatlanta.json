@@ -3,8 +3,42 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-24T05:11:48Z",
+ "updated": "2026-12-24T12:42:16Z",
  "posts": [
+  {
+   "id": "2136076070591885696",
+   "time": "2026-12-24T12:26:36Z",
+   "text": "A few snow flurries or brief light snow showers are also possible this afternoon, mainly in North Georgia, with little to no impact expected.",
+   "url": "https://x.com/NWSAtlanta/status/2136076070591885696",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HaTdwXOXsAAOCj4.jpg",
+     "alt": "A brief round of light snow showers is possible in North Georgia this afternoon, with a chance of some flurries in Central Georgia. Little to no impact is expected.",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2136076070591885696.png"
+  },
+  {
+   "id": "2136075559796891659",
+   "time": "2026-12-24T12:24:34Z",
+   "text": "A Flood Watch is in effect for our southeastern counties as scattered showers clear out later this afternoon.",
+   "url": "https://x.com/NWSAtlanta/status/2136075559796891659",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HaTdLTuXkAA7iqM.jpg",
+     "alt": "Between 3 and 5 inches of rain have already fallen across our southeastern counties, with isolated higher totals. A Flood Watch is in effect for the area, with another 1 to 2 inches possible today.",
+     "w": 960,
+     "h": 540,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2136075559796891659.png"
+  },
   {
    "id": "2135959646774972662",
    "time": "2026-12-24T04:43:58Z",
