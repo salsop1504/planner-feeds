@@ -3,8 +3,16 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-24T16:05:15Z",
+ "updated": "2026-12-24T18:05:53Z",
  "posts": [
+  {
+   "id": "2136159405376696325",
+   "time": "2026-12-24T17:57:44Z",
+   "text": "@Jamalwill20 Not at 600mb/~4km up where the snow is forming! Flurries/sleet can survive the trek down to the surface despite temperatures rising above freezing for a time, especially when they fall through a stout dry layer (supportive of evaporative cooling, which slows melting)",
+   "url": "https://x.com/NWSAtlanta/status/2136159405376696325",
+   "reply": true,
+   "images": []
+  },
   {
    "id": "2136125971833225617",
    "time": "2026-12-24T15:44:53Z",
@@ -198,23 +206,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2135499230164693392.png"
-  },
-  {
-   "id": "2135430347764514828",
-   "time": "2026-12-22T17:40:43Z",
-   "text": "\u203c\ufe0fUPDATE \u203c\ufe0f: Due to the potential for active weather tomorrow, this week's Routine Weekly Test has been postponed to Friday, December 25th \ud83c\udf84 at 11:30AM. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2135430347764514828",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HaKShKCXIAECXcf.jpg",
-     "alt": "Midland NOAA weather radio shown on the top half of a graphic conveying that the Routine Weekly Test has been moved from its originally scheduled date and time. The official NWS Atlanta website URL and the X username for NWS Atlanta is included in the bottom right corner. ",
-     "w": 1545,
-     "h": 2000,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2135430347764514828.png"
   }
  ]
 }
