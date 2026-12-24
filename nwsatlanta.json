@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-24T03:35:14Z",
+ "updated": "2026-12-24T05:11:48Z",
  "posts": [
+  {
+   "id": "2135959646774972662",
+   "time": "2026-12-24T04:43:58Z",
+   "text": "Flash Flood Warning continues for Johnson Corner GA until 4:00 AM EST",
+   "url": "https://x.com/NWSAtlanta/status/2135959646774972662",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HaRz-ioWEAAOTKX.jpg",
+     "alt": "This graphic displays a flash flood warning plotted on a map. The warning is in effect until 4:00 AM EST. The warning includes Johnson Corner GA.  This warning is for Southern Toombs County. Avoid walking or driving through flood waters! Move immediately to higher ground! There are 2,712 people in the warning along with 1 school and 0 hospitals.",
+     "w": 1020,
+     "h": 860,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2135959646774972662.png"
+  },
   {
    "id": "2135935560246051080",
    "time": "2026-12-24T03:08:15Z",
