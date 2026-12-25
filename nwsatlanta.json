@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-25T13:41:37Z",
+ "updated": "2026-12-25T16:35:57Z",
  "posts": [
   {
    "id": "2136450699483578456",
@@ -199,23 +199,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2135785569745621120.png"
-  },
-  {
-   "id": "2135772816762970174",
-   "time": "2026-12-23T16:21:34Z",
-   "text": "A tornado watch has been issued for parts of Florida, Georgia and South Carolina until 7 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2135772816762970174",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HaPKDbWWQAAeG3t.jpg",
-     "alt": "This graphic displays Tornado Watch watch number 740 plotted on a map. The watch is in effect until 7:00 PM EST. The watch includes parts of Florida, Georgia and South Carolina. The threats associated with this watch are a few tornadoes likely, isolated hail up to half inch size possible and scattered gusts up to 70 mph possible. There are 3,025,358 people in the watch along with 704 schools and 63 hospitals.",
-     "w": 1030,
-     "h": 780,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2135772816762970174.png"
   }
  ]
 }
