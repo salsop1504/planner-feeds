@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-25T03:09:08Z",
+ "updated": "2026-12-25T13:41:37Z",
  "posts": [
+  {
+   "id": "2136450699483578456",
+   "time": "2026-12-25T13:15:14Z",
+   "text": "Merry Christmas and Happy Holidays from all of us at NWS Atlanta! \ud83c\udf84\ud83c\udf85 With all of north and central Georgia now solidly post-frontal, today will be chilly and dry: highs in the 40s for most under abundant sunshine. #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2136450699483578456",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HaYyjFbW4AAOasv.jpg",
+     "alt": "The Christmas Day forecast for selected cities within NWS Atlanta's CWA. Highs and lows are running as much as 10-15 degrees below average following yesterday's frontal passage. Most will find morning lows in the 20s with afternoon highs remaining in the 40s. On the right, an out-of-focus image of a fully lit Christmas tree. ",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2136450699483578456.png"
+  },
   {
    "id": "2136285967463883077",
    "time": "2026-12-25T02:20:39Z",
