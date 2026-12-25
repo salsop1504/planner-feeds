@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-24T22:36:59Z",
+ "updated": "2026-12-25T02:38:53Z",
  "posts": [
+  {
+   "id": "2136285967463883077",
+   "time": "2026-12-25T02:20:39Z",
+   "text": "Temperatures will drop below freezing tonight, so leftover moisture on roads may freeze. Less traveled roads may have slick spots until temperatures warm above freezing after around 10 AM tomorrow (Friday) for most of the area. #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2136285967463883077",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/HaWcNM-XsAANbGn.jpg",
+     "alt": "On the right, a map shows a Special Weather Statement (SPS) in effect due to the possibility of patchy black ice. On the left, details on possible slick spots on some roads and a reminder to drive safely on secondary and tertiary roads, as black ice is difficult to see.",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2136285967463883077.png"
+  },
   {
    "id": "2136224143422972213",
    "time": "2026-12-24T22:14:59Z",
