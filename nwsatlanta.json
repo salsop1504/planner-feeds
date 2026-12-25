@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-25T02:38:53Z",
+ "updated": "2026-12-25T03:09:08Z",
  "posts": [
   {
    "id": "2136285967463883077",
@@ -199,23 +199,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2135772816762970174.png"
-  },
-  {
-   "id": "2135565859754045603",
-   "time": "2026-12-23T02:39:12Z",
-   "text": "Snow on Christmas Eve?! Maybe. Cold air will move into GA behind a cold front while some light rain redevelops behind it. If all the ingredients can align just right, a brief period of snow could develop during the afternoon and evening. Uncertainty is high, so stay tuned! #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2135565859754045603",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HaMN1QdXMAAunAO.jpg",
-     "alt": "On the left of the image is a graphic depicting a blue oval of near freezing air moving into Georgia from the west that slightly overlaps with a green bubble that represents light rain moving northeast over the state. A small area of overlap is shaded in purple, which represents possible snow over Georgia. On the right is text describing what is happening, which is provided in the post containing the image.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2135565859754045603.png"
   }
  ]
 }
