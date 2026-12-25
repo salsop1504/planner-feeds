@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-25T16:35:57Z",
+ "updated": "2026-12-25T17:13:45Z",
  "posts": [
   {
    "id": "2136450699483578456",
@@ -182,23 +182,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2135832493433782544.png"
-  },
-  {
-   "id": "2135785569745621120",
-   "time": "2026-12-23T17:12:15Z",
-   "text": "Severe Thunderstorm Warning including Lumber City GA, Scotland GA and  Jacksonville GA until 12:45 PM EST",
-   "url": "https://x.com/NWSAtlanta/status/2135785569745621120",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HaPVp0IXQAA8-am.jpg",
-     "alt": "This graphic displays a severe thunderstorm warning plotted on a map. The warning is in effect until 12:45 PM EST. The warning includes Lumber City GA, Scotland GA and Jacksonville GA.  This warning is for Telfair County in central Georgia. The threats associated with this warning are wind gusts up to 60 MPH and no hail expected. There are 4,608 people in the warning along with 0 schools and 0 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2135785569745621120.png"
   }
  ]
 }
