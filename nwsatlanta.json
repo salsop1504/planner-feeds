@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-26T20:34:26Z",
+ "updated": "2026-12-26T22:41:44Z",
  "posts": [
   {
    "id": "2136919914111697375",
@@ -79,23 +79,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2136285967463883077.png"
-  },
-  {
-   "id": "2136224143422972213",
-   "time": "2026-12-24T22:14:59Z",
-   "text": "[5:15 PM Christmas Eve] Radar and observations are trending drier generally along and north of I-85, but for the remainder of our forecast area, a light wintry mix could still be in the cards this evening. Like areas farther north, no accumulations are expected. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2136224143422972213",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/tweet_video_thumb/HaVkNVOW4AATE5H.jpg",
-     "alt": "",
-     "w": 1600,
-     "h": 900,
-     "kind": "animated_gif"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2136224143422972213.png"
   }
  ]
 }
