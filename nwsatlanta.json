@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-26T01:13:01Z",
+ "updated": "2026-12-26T03:12:28Z",
  "posts": [
   {
    "id": "2136626939334906187",
@@ -155,23 +155,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2135959646774972662.png"
-  },
-  {
-   "id": "2135935560246051080",
-   "time": "2026-12-24T03:08:15Z",
-   "text": "Flash Flood Warning including Santa Claus GA, Ohoopee GA and  Johnson Corner GA until 4:00 AM EST",
-   "url": "https://x.com/NWSAtlanta/status/2135935560246051080",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HaReEdBXgAAg9tt.jpg",
-     "alt": "This graphic displays a flash flood warning plotted on a map. The warning is in effect until 4:00 AM EST. The warning includes Santa Claus GA, Ohoopee GA and Johnson Corner GA.  This warning is for Toombs County in southeastern Georgia. Avoid walking or driving through flood waters! Move immediately to higher ground! There are 7,568 people in the warning along with 4 schools and 0 hospitals.",
-     "w": 1020,
-     "h": 860,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2135935560246051080.png"
   }
  ]
 }
