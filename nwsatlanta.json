@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-26T16:06:13Z",
+ "updated": "2026-12-26T18:07:28Z",
  "posts": [
   {
    "id": "2136626939334906187",
@@ -79,14 +79,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2136224143422972213.png"
-  },
-  {
-   "id": "2136159405376696325",
-   "time": "2026-12-24T17:57:44Z",
-   "text": "@Jamalwill20 Not at 600mb/~4km up where the snow is forming! Flurries/sleet can survive the trek down to the surface despite temperatures rising above freezing for a time, especially when they fall through a stout dry layer (supportive of evaporative cooling, which slows melting)",
-   "url": "https://x.com/NWSAtlanta/status/2136159405376696325",
-   "reply": true,
-   "images": []
   }
  ]
 }
