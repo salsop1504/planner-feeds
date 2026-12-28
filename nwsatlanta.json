@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-27T13:37:14Z",
+ "updated": "2026-12-28T02:11:57Z",
  "posts": [
+  {
+   "id": "2137352832999424036",
+   "time": "2026-12-28T01:00:00Z",
+   "text": "Here is the 5-day forecast for North and Central GA. The weather will start to clear up after a rainy and overcast Sunday, and stay dry through most of this week. Temps will be relatively consistent over the next few days with slight increases towards the end of the period. #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2137352832999424036",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/Haljbz6XoAAK4T7.jpg",
+     "alt": "The five-day forecast for North and Central Georgia. Shows the weather conditions and low/high temperatures Monday through Friday.",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2137352832999424036.png"
+  },
   {
    "id": "2137166075519189215",
    "time": "2026-12-27T12:37:53Z",
@@ -38,30 +55,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2136919914111697375.png"
-  },
-  {
-   "id": "2136626939334906187",
-   "time": "2026-12-26T00:55:33Z",
-   "text": "For most of north and central Georgia, Sunday will be a rainy day. For the northeast Georgia mountains, snow may mix with rain but impacts beyond localized slick spots on less-traveled roads are not expected. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2136626939334906187",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HabSvnpWcAA1cC2.jpg",
-     "alt": "On the left, a table showing the probability of precipitation from Saturday evening through Sunday evening, in 3-hour time steps. On the right, details on the forecast, including expected rainfall totals and the potential for a rain/snow mix in the northeast Georgia mountains.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    },
-    {
-     "url": "https://pbs.twimg.com/media/HabSuGbWAAAoRKd.jpg",
-     "alt": "On the left, a zoomed-in map of the snow accumulation forecast for northeast Georgia on Sunday. On the right, forecast details including the elevation above which accumulations are expected and localized slick conditions possible on less-traveled roads.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2136626939334906187.png"
   }
  ]
 }
