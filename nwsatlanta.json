@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-28T13:42:35Z",
+ "updated": "2026-12-28T20:34:54Z",
  "posts": [
   {
    "id": "2137533085046423721",
@@ -72,23 +72,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2137166075519189215.png"
-  },
-  {
-   "id": "2136919914111697375",
-   "time": "2026-12-26T20:19:44Z",
-   "text": "A light wintry mix of rain, snow, and freezing rain is possible across far north Georgia beginning early Sunday morning. \u26a0\ufe0fFine margins in the temperature profile (1-2 degrees) could result in changes to precipitation types and amounts. Be cautious on mountain roadways. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2136919914111697375",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HafdQvkXYAAl40_.jpg",
-     "alt": "On the right, Winter Weather Advisories (in purple) issued by WFO Atlanta and their neighbors, overlaid atop a map of a snapshot of the Southeast -- focused on Georgia. On the left, detailed hazard information: light snow and potentially ice accumulations are possible on Sunday morning for portions of far north Georgia, especially for areas above 1500ft in elevation. Travel may become difficult on mountain roadways. ",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2136919914111697375.png"
   }
  ]
 }
