@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-28T20:34:54Z",
+ "updated": "2026-12-29T12:42:24Z",
  "posts": [
   {
    "id": "2137533085046423721",
@@ -55,23 +55,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2137352832999424036.png"
-  },
-  {
-   "id": "2137166075519189215",
-   "time": "2026-12-27T12:37:53Z",
-   "text": "\ud83c\udf27\ufe0fA rather gloomy Sunday is on tap for north and central Georgia as widespread light to moderate rain (for most) and low clouds move across the area through the afternoon. \n\u26a0\ufe0fFor the higher elevations of north GA, a wintry mix may create difficult travel conditions. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2137166075519189215",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/tweet_video_thumb/Hai9GviXEAAS5cp.jpg",
-     "alt": "",
-     "w": 1200,
-     "h": 1200,
-     "kind": "animated_gif"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2137166075519189215.png"
   }
  ]
 }
