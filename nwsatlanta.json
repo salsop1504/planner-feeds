@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-29T22:43:46Z",
+ "updated": "2026-12-30T01:07:03Z",
  "posts": [
   {
    "id": "2138039908212121696",
@@ -72,23 +72,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2137402928860426350.png"
-  },
-  {
-   "id": "2137352832999424036",
-   "time": "2026-12-28T01:00:00Z",
-   "text": "Here is the 5-day forecast for North and Central GA. The weather will start to clear up after a rainy and overcast Sunday, and stay dry through most of this week. Temps will be relatively consistent over the next few days with slight increases towards the end of the period. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2137352832999424036",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/Haljbz6XoAAK4T7.jpg",
-     "alt": "The five-day forecast for North and Central Georgia. Shows the weather conditions and low/high temperatures Monday through Friday.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2137352832999424036.png"
   }
  ]
 }
