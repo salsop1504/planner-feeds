@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-30T01:07:03Z",
+ "updated": "2026-12-30T04:41:52Z",
  "posts": [
   {
    "id": "2138039908212121696",
@@ -55,23 +55,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2137533085046423721.png"
-  },
-  {
-   "id": "2137402928860426350",
-   "time": "2026-12-28T04:19:03Z",
-   "text": "Temperatures in far N/NE GA will drop below freezing overnight, which will lead to patches of black ice on roads that remain wet from earlier rain/snow. \nBlack ice conditions will persist through the Monday morning commute, so exercise caution if traveling in these areas. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2137402928860426350",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HamT4rPWMAAY4TW.jpg",
-     "alt": "",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2137402928860426350.png"
   }
  ]
 }
