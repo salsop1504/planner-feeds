@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-30T04:41:52Z",
+ "updated": "2026-12-30T13:07:34Z",
  "posts": [
   {
    "id": "2138039908212121696",
@@ -38,23 +38,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2137933311200637142.png"
-  },
-  {
-   "id": "2137533085046423721",
-   "time": "2026-12-28T12:56:15Z",
-   "text": "Patchy black ice will remain possible across portions of Northeast GA for the next few hours as temperatures slowly warm back up above freezing. \nPlease stay alert and use caution while traveling in these areas! #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2137533085046423721",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HaoKTYnX0AAp8h-.jpg",
-     "alt": "On the left, forecast details. On the right, a map of the area at risk for patchy black ice.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2137533085046423721.png"
   }
  ]
 }
