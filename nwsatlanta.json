@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-31T01:42:00Z",
+ "updated": "2026-12-31T15:42:47Z",
  "posts": [
   {
    "id": "2138443942639333832",
@@ -38,23 +38,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2138039908212121696.png"
-  },
-  {
-   "id": "2137933311200637142",
-   "time": "2026-12-29T15:26:36Z",
-   "text": "\u2744\ufe0f Snow showers will be around the north GA mountains through this evening. While snow may be seen at lower elevations, accumulations of up to 0.5\" will likely be limited to spots above 3,000 feet.\nSlippery conditions may develop at these higher elevations. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2137933311200637142",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/Hat2LQLXEAApEJW.jpg",
-     "alt": "On the left, forecast details. On the right, a map of the region with the area under a special weather statement highlighted.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2137933311200637142.png"
   }
  ]
 }
