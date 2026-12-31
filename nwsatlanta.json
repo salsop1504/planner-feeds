@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-31T22:11:57Z",
+ "updated": "2026-12-31T22:44:06Z",
  "posts": [
   {
    "id": "2138753932071747943",
@@ -55,23 +55,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2138443942639333832.png"
-  },
-  {
-   "id": "2138039908212121696",
-   "time": "2026-12-29T22:30:11Z",
-   "text": "Seasonable weather will continue across north and central GA through the weekend. After a cold start to the day Thursday, temps will gradually warm into the weekend. Other than a chance for rain showers late Friday and early Saturday in north GA, conditions will remain dry. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2138039908212121696",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/HavXNDwXQAMPiUS.jpg",
-     "alt": "On the left, a chart of high and low temperature forecasts from Wednesday through next Monday. On the right, details about the forecast.",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2138039908212121696.png"
   }
  ]
 }
