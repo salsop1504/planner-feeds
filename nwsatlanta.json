@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2027-01-01T16:41:37Z",
+ "updated": "2027-01-01T23:13:47Z",
  "posts": [
+  {
+   "id": "2139136369192755608",
+   "time": "2027-01-01T23:07:08Z",
+   "text": "As a mid-level cloud deck builds in from the northwest, the light from our first sunset of 2027 illuminates virga underneath the deck. \nVirga is defined as an observable streak or shaft of precipitation that evaporates or sublimates before reaching the ground.",
+   "url": "https://x.com/NWSAtlanta/status/2139136369192755608",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/Ha-9JU7WYAA7zd8.jpg",
+     "alt": "",
+     "w": 4096,
+     "h": 3072,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2139136369192755608.png"
+  },
   {
    "id": "2139036272949952603",
    "time": "2027-01-01T16:29:23Z",
