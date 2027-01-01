@@ -3,8 +3,25 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2026-12-31T22:44:06Z",
+ "updated": "2027-01-01T16:41:37Z",
  "posts": [
+  {
+   "id": "2139036272949952603",
+   "time": "2027-01-01T16:29:23Z",
+   "text": "\ud83d\udcca 2026 is in the books! Here's a look back at some of the weather extremes and annual rainfall totals for Atlanta, Athens, Columbus, and Macon.\nHappy New Year from all of us at NWS Atlanta! \ud83c\udf89 #gawx",
+   "url": "https://x.com/NWSAtlanta/status/2139036272949952603",
+   "reply": false,
+   "images": [
+    {
+     "url": "https://pbs.twimg.com/media/Ha9h4c6XIAARomh.png",
+     "alt": "2026 weather summary for Atlanta, Athens, Columbus, and Macon, highlighting temperature extremes, highest daily rainfall, and annual precipitation totals.",
+     "w": 1920,
+     "h": 1080,
+     "kind": "photo"
+    }
+   ],
+   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2139036272949952603.png"
+  },
   {
    "id": "2138753932071747943",
    "time": "2026-12-31T21:47:28Z",
