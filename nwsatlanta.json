@@ -3,7 +3,7 @@
  "handle": "NWSAtlanta",
  "name": "NWS Atlanta",
  "avatar": "https://pbs.twimg.com/profile_images/876443869071773696/niY9zHK7_bigger.jpg",
- "updated": "2027-01-01T23:13:47Z",
+ "updated": "2027-01-02T01:41:43Z",
  "posts": [
   {
    "id": "2139136369192755608",
@@ -72,23 +72,6 @@
     }
    ],
    "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2138680169481265432.png"
-  },
-  {
-   "id": "2138443942639333832",
-   "time": "2026-12-31T01:15:40Z",
-   "text": "Good Evening! New Year's Eve looks to be quiet with temperatures in the 30s for North/Central GA as the clock strikes midnight on Thursday. A chance for rain is possible in far North GA later on New Years Day, but rainfall will be light and thunderstorms are not expected. #gawx",
-   "url": "https://x.com/NWSAtlanta/status/2138443942639333832",
-   "reply": false,
-   "images": [
-    {
-     "url": "https://pbs.twimg.com/media/Ha1FoJhWkAAh0yl.jpg",
-     "alt": "",
-     "w": 1920,
-     "h": 1080,
-     "kind": "photo"
-    }
-   ],
-   "image": "https://raw.githubusercontent.com/salsop1504/planner-feeds/main/posts/2138443942639333832.png"
   }
  ]
 }
